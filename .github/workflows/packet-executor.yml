@@ -1,0 +1,122 @@
+name: packet-executor
+run-name: packet-${{ inputs.intent_id }}
+# Executes ONE .github-dispatch-queue packet by intent_id.
+# Org execution repo (workflows only, public, free Actions $0).
+# Private canonical justjay472026/video-pipeline is NEVER mirrored here;
+# packet_executor.py is checked out per-run at main HEAD via secret
+# CANONICAL_READ_PAT, fail-closed if missing. dry_run=true validates
+# inputs only (no checkout/render/publish).
+on:
+  workflow_dispatch:
+    inputs:
+      intent_id: {description: "Packet intent_id", required: true, type: string}
+      packet_json: {description: "Full packet JSON (intent_id,label,cmd,cwd,lane)", required: true, type: string}
+      chain_id: {description: "Serial chain; default = intent_id", required: false, default: "", type: string}
+      asset_bundle_url: {description: "Optional same-repo release asset URL of workspace-relative assets+scripts", required: false, default: "", type: string}
+      asset_artifact_run_id: {description: "Optional run id holding artifact packet-assets-<intent_id>", required: false, default: "", type: string}
+      asset_artifact_name: {description: "Optional artifact name override (chain output)", required: false, default: "", type: string}
+      dry_run: {description: "Validate only, no render", required: false, default: "false", type: string}
+concurrency:
+  group: packet-${{ inputs.intent_id }}
+  cancel-in-progress: false
+permissions: {contents: read, actions: read}
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      PACKET_ROOT: ${{ github.workspace }}/packet-workspace
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+      GEMINI_KEYS_ENV: ${{ secrets.GEMINI_KEYS_ENV }}
+      GEMINI_KEY_1: ${{ secrets.GEMINI_KEY_1 }}
+      GEMINI_KEY_2: ${{ secrets.GEMINI_KEY_2 }}
+      GEMINI_KEY_3: ${{ secrets.GEMINI_KEY_3 }}
+      GEMINI_KEY_4: ${{ secrets.GEMINI_KEY_4 }}
+      GEMINI_KEY_5: ${{ secrets.GEMINI_KEY_5 }}
+      GEMINI_KEY_6: ${{ secrets.GEMINI_KEY_6 }}
+      GEMINI_KEY_7: ${{ secrets.GEMINI_KEY_7 }}
+      GEMINI_KEY_8: ${{ secrets.GEMINI_KEY_8 }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
+      GOOGLE_DRIVE_ACCESS_TOKEN: ${{ secrets.GOOGLE_DRIVE_ACCESS_TOKEN }}
+      BUNDLE_KEY: ${{ secrets.BUNDLE_KEY }}
+    steps:
+      - name: Dry-run validate (renders nothing)
+        if: inputs.dry_run == 'true'
+        env: {PACKET_JSON: "${{ inputs.packet_json }}"}
+        run: |
+          python3 -c "import json,os; p=json.loads(os.environ['PACKET_JSON']); assert isinstance(p.get('cmd'),list), 'cmd must be argv list'; print('DRY-RUN PASS packet validate intent=${{ inputs.intent_id }} lane='+str(p.get('lane'))+' cmd_argv='+str(len(p['cmd']))+' rendered nothing, uploaded nothing')"
+      - name: Fail closed if CANONICAL_READ_PAT missing
+        if: inputs.dry_run != 'true'
+        env: {CANONICAL_READ_PAT: "${{ secrets.CANONICAL_READ_PAT }}"}
+        run: |
+          if [ -z "$CANONICAL_READ_PAT" ]; then
+            echo "::error::CANONICAL_READ_PAT secret missing on ${{ github.repository }}; SEND_BACK, nothing rendered/published"
+            exit 1
+          fi
+          echo "CANONICAL_READ_PAT present (name only)"
+      - uses: actions/checkout@v4
+        if: inputs.dry_run != 'true'
+      - name: Checkout canonical packet executor at main HEAD (SHA-exact)
+        if: inputs.dry_run != 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: justjay472026/video-pipeline
+          ref: main
+          token: ${{ secrets.CANONICAL_READ_PAT }}
+          path: canonical-src
+          sparse-checkout: scripts/github_autonomous/packet_executor.py
+          sparse-checkout-cone-mode: false
+      - name: Record canonical SHA
+        if: inputs.dry_run != 'true'
+        working-directory: canonical-src
+        run: echo "canonical HEAD $(git rev-parse HEAD) exec=${{ github.repository }}"
+      - uses: actions/setup-python@v5
+        if: inputs.dry_run != 'true'
+        with: {python-version: "3.12"}
+      - name: Install render/QC deps
+        if: inputs.dry_run != 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg unzip
+          pip install -q faster-whisper pillow numpy || echo "WARN faster-whisper install failed; whisper packets SEND_BACK on missing module"
+      - name: Fetch assets (artifact)
+        if: inputs.dry_run != 'true' && inputs.asset_artifact_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ inputs.asset_artifact_name != '' && inputs.asset_artifact_name || format('packet-assets-{0}', inputs.intent_id) }}
+          path: .
+          run-id: ${{ inputs.asset_artifact_run_id }}
+          github-token: ${{ github.token }}
+      - name: Fetch assets (bundle URL, fail-closed)
+        if: inputs.dry_run != 'true'
+        env: {BUNDLE_URL: "${{ inputs.asset_bundle_url }}"}
+        run: |
+          mkdir -p packet-workspace
+          if [ -n "$BUNDLE_URL" ]; then
+            curl -fsSL -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/octet-stream" "$BUNDLE_URL" -o /tmp/bundle.bin
+            if ! unzip -q -o /tmp/bundle.bin -d packet-workspace 2>/dev/null; then
+              openssl enc -d -aes-256-cbc -pbkdf2 -pass env:BUNDLE_KEY -in /tmp/bundle.bin -out /tmp/bundle.zip
+              unzip -q -o /tmp/bundle.zip -d packet-workspace
+            fi
+          else
+            echo "No asset source supplied; executor will SEND_BACK exact missing paths (never fake)."
+          fi
+      - name: Execute packet (fail-closed SEND_BACK on missing assets)
+        if: inputs.dry_run != 'true'
+        env: {PACKET_JSON: "${{ inputs.packet_json }}"}
+        run: python3 canonical-src/scripts/github_autonomous/packet_executor.py --packet-json "$PACKET_JSON"
+
+      - name: Upload result + encrypted outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: packet-result-${{ inputs.intent_id }}
+          path: |
+            packet-result.json
+            packet-workspace/**/outputs/*.enc
+          if-no-files-found: ignore

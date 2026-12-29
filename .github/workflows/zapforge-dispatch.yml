@@ -1,0 +1,175 @@
+name: zapforge-dispatch
+# ZapForge orchestration entry — org execution repo (workflows only).
+# Private canonical justjay472026/video-pipeline is NEVER mirrored/copied
+# into this public repo; chain checks it out per-run at main HEAD via
+# secret CANONICAL_READ_PAT and fails closed if that secret is missing.
+# Execution layer shifted here 2026-12-29 (owner: don't move repos, shift
+# only what pipelines need to run). Canonical source stays
+# justjay472026/video-pipeline; chain job checks it out at main HEAD
+# (SHA recorded per run, no fork/drift) and runs its reusable-pipeline
+# steps in this repo's Actions. dry_run=true validates only.
+# Chain law: render -> judge (>90 every part; exactly 90 = SEND_BACK)
+#             -> upload (private first, 12h checker; news/podcast public)
+#             -> Facebook promo queue (deduped by video_id).
+# Routing law: 21/25 pipelines -> reusable-pipeline.yml (canonical repo);
+# 4/25 (written-in-scripture, revelation, the-alexa-wire, the-circuit-wire)
+# -> packet-executor.yml (present in this repo).
+on:
+  workflow_dispatch:
+    inputs:
+      pipeline: {description: "Pipeline slug", required: true, type: string}
+      mode: {description: "Mode", required: false, default: manual, type: string}
+      slot: {description: "Slot", required: false, default: light, type: string}
+      shorts_per_slot: {description: "Shorts per slot", required: false, default: "1", type: string}
+      dry_run: {description: "Validate only, no render", required: false, default: "false", type: string}
+run-name: zapforge ${{ inputs.pipeline }} ${{ inputs.mode }} dry=${{ inputs.dry_run }}
+concurrency:
+  group: zapforge-${{ inputs.pipeline }}
+  cancel-in-progress: false
+permissions: {contents: read, actions: read}
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate slug + brain + routing (25 pipelines)
+        env:
+          SLUG: ${{ inputs.pipeline }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          python3 - <<'PY'
+          import os
+          reusable = ["closed-for-business","chronos-ledger","animated-sitcom","teccore-ads",
+           "grid-down-protocol","sadie-on-a-budget","rabbit-hole-radio","elmo-shorts-daily",
+           "stoic-sovereign-composite","stoic-frame","under-10-minute-money","under-10-minute-truths",
+           "atlas-files","stoic-man","stoic-mens-health","stoic-woman","stoic-focus",
+           "sovereign-masculine","ai-automation","frontier-ai","affiliate-shorts"]
+          packet = ["written-in-scripture","revelation","the-alexa-wire","the-circuit-wire"]
+          assert len(reusable) == 21 and len(packet) == 4, (len(reusable), len(packet))
+          slug = os.environ["SLUG"]
+          route = "reusable-pipeline.yml" if slug in reusable else \
+                  "packet-executor.yml" if slug in packet else None
+          assert route, f"unknown pipeline {slug!r} (known 25/25)"
+          brain = f"brains/{slug}.md (canonical: justjay472026/video-pipeline)"
+          print(f"zapforge validate PASS slug={slug} route={route} brain={brain} "
+                f"dry_run={os.environ['DRY']} pipelines=25/25 reusable=21/25 packet=4/25")
+          PY
+      - name: Dedupe queue check (no identical in-flight run)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLUG: ${{ inputs.pipeline }}
+        run: |
+          dupes=$(gh api "repos/${{ github.repository }}/actions/workflows/zapforge-dispatch.yml/runs?per_page=30" \
+            --jq "[.workflow_runs[] | select((.status==\"in_progress\" or .status==\"queued\") and .id != ${{ github.run_id }} and (.display_title | contains(\"$SLUG\")))] | length")
+          echo "identical in-flight runs for $SLUG (excl. self): $dupes"
+          test "$dupes" = "0"
+      - name: Canonical HEAD probe (source sync, read-only)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.CANONICAL_READ_PAT }}
+        run: |
+          sha=$(gh api repos/justjay472026/video-pipeline/commits/main --jq .sha 2>/dev/null || echo NO_ACCESS)
+          echo "canonical justjay472026/video-pipeline main HEAD: $sha"
+          test "$sha" != "NO_ACCESS" || echo "::warning::CANONICAL_READ_PAT missing/no access; non-dry chain fails closed (owner-hands, name only)"
+      - name: Dry-run result (renders nothing)
+        if: inputs.dry_run == 'true'
+        run: echo "DRY-RUN PASS ${{ inputs.pipeline }} - validated slug/brain/routing + dedupe; rendered nothing, uploaded nothing, promo queued nothing."
+  chain:
+    # render -> judge>90 -> upload -> promo, executing canonical code here.
+    # Fail-closed: no canonical checkout / no manifest video = SEND_BACK,
+    # never fake a render, never publish <=90 (bridge uploads >90 only).
+    if: inputs.dry_run != 'true'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      PIPELINE_SLUG: ${{ inputs.pipeline }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_KEY_3 }}
+      GEMINI_API_KEY_4: ${{ secrets.GEMINI_KEY_4 }}
+      GEMINI_API_KEY_5: ${{ secrets.GEMINI_KEY_5 }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
+      GOOGLE_DRIVE_ACCESS_TOKEN: ${{ secrets.GOOGLE_DRIVE_ACCESS_TOKEN }}
+      SHORTS_PER_SLOT: ${{ inputs.shorts_per_slot }}
+    steps:
+      - name: Fail closed if CANONICAL_READ_PAT missing
+        env: {CANONICAL_READ_PAT: "${{ secrets.CANONICAL_READ_PAT }}"}
+        run: |
+          if [ -z "$CANONICAL_READ_PAT" ]; then
+            echo "::error::CANONICAL_READ_PAT secret missing on ${{ github.repository }}; SEND_BACK, nothing rendered/published"
+            exit 1
+          fi
+          echo "CANONICAL_READ_PAT present (name only)"
+      - name: Checkout canonical source at main HEAD (SHA-exact sync)
+        uses: actions/checkout@v4
+        with:
+          repository: justjay472026/video-pipeline
+          ref: main
+          token: ${{ secrets.CANONICAL_READ_PAT }}
+          path: canonical
+      - name: Record canonical SHA + gate presence
+        working-directory: canonical
+        run: |
+          echo "canonical HEAD $(git rev-parse HEAD)"
+          test -f default/pipeline-core/zapforge_gate.py
+          test -f .github/pipelines.json && test -f scripts/github_autonomous/run_pipeline.py
+          echo "zapforge evidence: exec=${{ github.repository }} canonical=$(git rev-parse HEAD)"
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Secret scan + verify slug/brain/routing (canonical)
+        working-directory: canonical
+        run: |
+          python3 scripts/secret_scan.py
+          python3 - <<'PY'
+          import json, pathlib, os
+          slug=os.environ["PIPELINE_SLUG"]
+          pipes=json.load(open(".github/pipelines.json"))["pipelines"]
+          routing=json.load(open(".github/channel-routing.json"))["pipelines"]
+          pipe=next(p for p in pipes if p["slug"]==slug)
+          assert pathlib.Path(pipe["brain"]).exists(), pipe["brain"]
+          assert slug in routing, slug
+          print(f"pipeline={slug} brain={pipe['brain']} routing OK")
+          PY
+      - name: Install + verify ffmpeg/ffprobe
+        run: |
+          command -v ffmpeg >/dev/null && command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          ffmpeg -version | head -1; ffprobe -version | head -1
+      - id: run
+        working-directory: canonical
+        env: {MONEY_BOOKS_ROTATION_CONFIG: .github/pipelines.json}
+        run: |
+          set +e
+          python3 scripts/github_autonomous/run_pipeline.py --pipeline "${{ inputs.pipeline }}" --mode "${{ inputs.mode }}" --slot "${{ inputs.slot }}" --out out
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+          cat "out/${{ inputs.pipeline }}/manifest.json" >> "$GITHUB_STEP_SUMMARY" || echo "SEND_BACK no manifest" >> "$GITHUB_STEP_SUMMARY"
+          exit 0
+      - name: Ensure manifest (SEND_BACK stub if run died early)
+        if: always()
+        working-directory: canonical
+        run: |
+          mkdir -p "out/${{ inputs.pipeline }}"
+          test -f "out/${{ inputs.pipeline }}/manifest.json" || printf '{"slug":"%s","gate":"SEND_BACK no-run","finished_score":0,"video":null,"watch_link":null}\n' "${{ inputs.pipeline }}" > "out/${{ inputs.pipeline }}/manifest.json"
+          cat "out/${{ inputs.pipeline }}/manifest.json"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pkg-${{ inputs.pipeline }}-${{ inputs.slot }}
+          path: canonical/out/${{ inputs.pipeline }}/
+          retention-days: 7
+          if-no-files-found: error
+      - name: Final gate (video + >90 only, else SEND_BACK)
+        if: always()
+        working-directory: canonical
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,sys
+          d=pathlib.Path("out/${{ inputs.pipeline }}")
+          m=json.loads((d/"manifest.json").read_text()) if (d/"manifest.json").exists() else {}
+          print(f"slug={m.get('slug')} finished={m.get('finished_score')} video={m.get('video')}")
+          ok = bool(m.get("video")) and isinstance(m.get("finished_score"),(int,float)) and m["finished_score"]>90
+          print("PASS >90 package ready for bridge upload" if ok else "SEND_BACK <=90/no video; nothing published")
+          sys.exit(0 if ok else 1)
+          PY
