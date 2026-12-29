@@ -44,10 +44,10 @@ manifest=[]
 for num,desc in cues:
     img=render(desc,1920,1080); f=OUT/f"still-{int(num):02d}.jpg"; img.save(f,quality=88)
     manifest.append({"id":f"still-{int(num):02d}","path":f"stills/{f.name}","cue":int(num),"desc":desc,
-      "sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"phash":dhash(img),"placeholder":True})
+      "sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"phash":dhash(Image.open(f)),"placeholder":True})
 for i,label in enumerate(["DO NOTHING FIRST","CUT THE LEASH","STAY QUIET. WIN."],1):
     img=render(f"short{i}{label}",1080,1920,label); f=OUT/f"short-{i}-thumb.jpg"; img.save(f,quality=88)
     manifest.append({"id":f"short-{i}-thumb","path":f"stills/{f.name}","cue":f"short{i}","desc":label,
-      "sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"phash":dhash(img),"placeholder":True})
+      "sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"phash":dhash(Image.open(f)),"placeholder":True})
 (H/"manifest.json").write_text(json.dumps({"episode":"EP01-approval","assets":manifest},indent=2))
 print(json.dumps({"stills":len(cues),"short_thumbs":3,"unique_sha256":len({m['sha256'] for m in manifest})}))
