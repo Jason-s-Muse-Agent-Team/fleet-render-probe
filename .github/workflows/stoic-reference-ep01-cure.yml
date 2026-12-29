@@ -1,0 +1,58 @@
+name: Stoic Reference Pipeline EP01 Cure
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "gate (package+stills+no-repeat) or full (VoiceForge render, fail-closed)"
+        default: "gate"
+permissions:
+  contents: read
+jobs:
+  ep01-gate:
+    name: "stoic-reference: ep01 entry+package-gate"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet pillow
+      - name: "stoic-reference: lane entry + no-repeat tests"
+        run: |
+          python3 lanes/stoic-reference-pipeline/pipeline_entry.py --preflight
+          python3 lanes/stoic-reference-pipeline/test_no_repeat_gate.py
+      - name: "stoic-reference: EP01 completeness gate (judge prevention gate)"
+        run: python3 lanes/stoic-reference-pipeline/episodes/EP01-approval/ep01_gate.py
+  ep01-stills:
+    name: "stoic-reference: ep01 stills 84+3 no-repeat"
+    needs: ep01-gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet pillow
+      - name: "stoic-reference: build 84 stills + 3 Short thumbs (placeholder label)"
+        run: python3 lanes/stoic-reference-pipeline/episodes/EP01-approval/make_stills.py
+      - name: "stoic-reference: NO-REPEAT gate on real assets"
+        run: python3 lanes/stoic-reference-pipeline/no_repeat_gate.py lanes/stoic-reference-pipeline/episodes/EP01-approval/manifest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stoic-reference-ep01-stills-manifest
+          path: |
+            lanes/stoic-reference-pipeline/episodes/EP01-approval/manifest.json
+            lanes/stoic-reference-pipeline/episodes/EP01-approval/stills/
+          retention-days: 14
+  ep01-render-hold:
+    name: "stoic-reference: ep01 VoiceForge render (fail-closed hold)"
+    needs: ep01-stills
+    runs-on: ubuntu-latest
+    env:
+      VOICEFORGE_ENDPOINT: ${{ secrets.VOICEFORGE_ENDPOINT }}
+    steps:
+      - name: "stoic-reference: render contract check"
+        run: |
+          echo "Contract: VoiceForge only, -14 LUFS TP<=-1, no SFX between words, captions word-for-word never ahead, 4K, 3-judge full-watch >90 every part, private+12h."
+          echo "Blockers before render PASS: refs whole-watch 0/25, final AI oil-painting stills 0/84 (placeholders only)."
+          if [ "${{ github.event.inputs.mode }}" != "full" ]; then echo "GATE MODE: render held, no fake PASS. SEND_BACK stands for publish."; exit 0; fi
+          if [ -z "$VOICEFORGE_ENDPOINT" ]; then echo "SEND_BACK: VoiceForge endpoint/secret absent, no substitute TTS."; exit 2; fi
+          echo "SEND_BACK: VoiceForge present but refs/stills blockers above unresolved."; exit 2
