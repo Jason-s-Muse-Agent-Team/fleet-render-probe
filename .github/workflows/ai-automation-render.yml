@@ -1,4 +1,4 @@
-name: AI Automation Render (real: VoiceForge -> FIT -> exact 4K -> 3-judge -> private+12h Studio)
+name: 'AI Automation Render (real VoiceForge FIT exact 4K 3-judge private+12h Studio)'
 # Gene Dodaro watchdog/render seat 2026-12-29. Not a probe: render mode
 # synthesizes via VoiceForge only, inserts FIT pieces, burns captions,
 # measures -14 LUFS / TP<=-1. Schedule fires once 2026-12-30 03:05 ET

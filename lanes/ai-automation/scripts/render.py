@@ -16,10 +16,15 @@ def probe(p):
  w,h=o.split(","); return int(w),int(h)
 def duration(p):
  return float(subprocess.check_output(["ffprobe","-v","quiet","-show_entries","format=duration","-of","csv=p=0",str(p)],text=True))
-def measure(p):
+def measure_full(p):
  r=subprocess.run(["ffmpeg","-i",str(p),"-af","loudnorm=print_format=json","-f","null","-"],capture_output=True,text=True)
- m=re.findall(r"\{[^{}]*\"input_i\"[^{}]*\}",r.stderr,re.S); d=json.loads(m[-1])
- return float(d["input_i"]),float(d["input_tp"])
+ m=re.findall(r"\{[^{}]*\"input_i\"[^}]*\}",r.stderr,re.S); return json.loads(m[-1])
+def measure(p):
+ d=measure_full(p); return float(d["input_i"]),float(d["input_tp"])
+def loudnorm_af(narr):
+ d=measure_full(narr)
+ return (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={d['input_i']}:measured_TP={d['input_tp']}"
+         f":measured_LRA={d['input_lra']}:measured_thresh={d['input_thresh']}:offset={d['target_offset']}:linear=true")
 def tts(text,voice,out):
  vf=os.environ.get("VOICEFORGE_DIR","")
  if not vf or not (Path(vf)/"voiceforge.py").exists():
@@ -69,8 +74,7 @@ def captions_srt(script,dur,path):
  path.write_text("\n".join(lines)); return len(chunks)
 def assemble(video,narr,srt,final,w,h):
  # pass1 measure narration, pass2 linear loudnorm to -14 / TP-1.5 target
- li,tp=measure(narr); gain=-14.0-li
- af=f"volume={gain:.2f}dB,alimiter=limit=0.891"  # -1 dBTP ceiling
+ af=loudnorm_af(narr)
  vf=f"subtitles={srt}:force_style='FontSize=60,Alignment=2,MarginV=40,BorderStyle=1,Outline=2'" if srt else "null"
  run(["ffmpeg","-nostats","-loglevel","error","-y","-i",str(video),"-i",str(narr),
   "-vf",vf,"-af",af,"-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p",
@@ -100,10 +104,9 @@ def render(packet_path,outdir):
   ssrt=work/f"short{i}.srt"; captions_srt(s["script"],sd,ssrt)
   sf=out/f"{p['episode_id']}-short{i}.mp4"
   # Shorts captions middle-top 110 inside safe margins
-  li,_=measure(sn)
   run(["ffmpeg","-nostats","-loglevel","error","-y","-i",str(sv),"-i",str(sn),
    "-vf",f"subtitles={ssrt}:force_style='FontSize=110,Alignment=8,MarginV=220,BorderStyle=1,Outline=2'",
-   "-af",f"volume={-14.0-li:.2f}dB,alimiter=limit=0.891","-c:v","libx264","-preset","veryfast",
+   "-af",loudnorm_af(sn),"-c:v","libx264","-preset","veryfast",
    "-pix_fmt","yuv420p","-c:a","aac","-shortest",str(sf)])
   sl,stp=measure(sf)
   if abs(sl+14)>0.5 or stp>-1.0: sys.exit(f"SEND_BACK short{i}_loudness {sl} {stp}")
