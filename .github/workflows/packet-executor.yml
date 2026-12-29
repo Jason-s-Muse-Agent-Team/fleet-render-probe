@@ -4,7 +4,7 @@ run-name: packet-${{ inputs.intent_id }}
 # Org execution repo (workflows only, public, free Actions $0).
 # Private canonical justjay472026/video-pipeline is NEVER mirrored here;
 # packet_executor.py is checked out per-run at main HEAD via secret
-# CANONICAL_READ_PAT, fail-closed if missing. dry_run=true validates
+# CANONICAL_SSH_KEY, fail-closed if missing. dry_run=true validates
 # inputs only (no checkout/render/publish).
 on:
   workflow_dispatch:
@@ -51,15 +51,15 @@ jobs:
         env: {PACKET_JSON: "${{ inputs.packet_json }}"}
         run: |
           python3 -c "import json,os; p=json.loads(os.environ['PACKET_JSON']); assert isinstance(p.get('cmd'),list), 'cmd must be argv list'; print('DRY-RUN PASS packet validate intent=${{ inputs.intent_id }} lane='+str(p.get('lane'))+' cmd_argv='+str(len(p['cmd']))+' rendered nothing, uploaded nothing')"
-      - name: Fail closed if CANONICAL_READ_PAT missing
+      - name: Fail closed if CANONICAL_SSH_KEY missing
         if: inputs.dry_run != 'true'
-        env: {CANONICAL_READ_PAT: "${{ secrets.CANONICAL_READ_PAT }}"}
+        env: {CANONICAL_SSH_KEY: "${{ secrets.CANONICAL_SSH_KEY }}"}
         run: |
-          if [ -z "$CANONICAL_READ_PAT" ]; then
-            echo "::error::CANONICAL_READ_PAT secret missing on ${{ github.repository }}; SEND_BACK, nothing rendered/published"
+          if [ -z "$CANONICAL_SSH_KEY" ]; then
+            echo "::error::CANONICAL_SSH_KEY secret missing on ${{ github.repository }}; SEND_BACK, nothing rendered/published"
             exit 1
           fi
-          echo "CANONICAL_READ_PAT present (name only)"
+          echo "CANONICAL_SSH_KEY present (name only)"
       - uses: actions/checkout@v4
         if: inputs.dry_run != 'true'
       - name: Checkout canonical packet executor at main HEAD (SHA-exact)
@@ -68,7 +68,7 @@ jobs:
         with:
           repository: justjay472026/video-pipeline
           ref: main
-          token: ${{ secrets.CANONICAL_READ_PAT }}
+          ssh-key: ${{ secrets.CANONICAL_SSH_KEY }}
           path: canonical-src
           sparse-checkout: scripts/github_autonomous/packet_executor.py
           sparse-checkout-cone-mode: false

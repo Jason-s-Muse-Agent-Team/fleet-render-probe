@@ -2,7 +2,7 @@ name: zapforge-dispatch
 # ZapForge orchestration entry — org execution repo (workflows only).
 # Private canonical justjay472026/video-pipeline is NEVER mirrored/copied
 # into this public repo; chain checks it out per-run at main HEAD via
-# secret CANONICAL_READ_PAT and fails closed if that secret is missing.
+# secret CANONICAL_SSH_KEY and fails closed if that secret is missing.
 # Execution layer shifted here 2026-12-29 (owner: don't move repos, shift
 # only what pipelines need to run). Canonical source stays
 # justjay472026/video-pipeline; chain job checks it out at main HEAD
@@ -66,11 +66,11 @@ jobs:
       - name: Canonical HEAD probe (source sync, read-only)
         continue-on-error: true
         env:
-          GH_TOKEN: ${{ secrets.CANONICAL_READ_PAT }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           sha=$(gh api repos/justjay472026/video-pipeline/commits/main --jq .sha 2>/dev/null || echo NO_ACCESS)
           echo "canonical justjay472026/video-pipeline main HEAD: $sha"
-          test "$sha" != "NO_ACCESS" || echo "::warning::CANONICAL_READ_PAT missing/no access; non-dry chain fails closed (owner-hands, name only)"
+          test "$sha" != "NO_ACCESS" || echo "::warning::CANONICAL_SSH_KEY missing/no access; non-dry chain fails closed (owner-hands, name only)"
       - name: Dry-run result (renders nothing)
         if: inputs.dry_run == 'true'
         run: echo "DRY-RUN PASS ${{ inputs.pipeline }} - validated slug/brain/routing + dedupe; rendered nothing, uploaded nothing, promo queued nothing."
@@ -95,20 +95,20 @@ jobs:
       GOOGLE_DRIVE_ACCESS_TOKEN: ${{ secrets.GOOGLE_DRIVE_ACCESS_TOKEN }}
       SHORTS_PER_SLOT: ${{ inputs.shorts_per_slot }}
     steps:
-      - name: Fail closed if CANONICAL_READ_PAT missing
-        env: {CANONICAL_READ_PAT: "${{ secrets.CANONICAL_READ_PAT }}"}
+      - name: Fail closed if CANONICAL_SSH_KEY missing
+        env: {CANONICAL_SSH_KEY: "${{ secrets.CANONICAL_SSH_KEY }}"}
         run: |
-          if [ -z "$CANONICAL_READ_PAT" ]; then
-            echo "::error::CANONICAL_READ_PAT secret missing on ${{ github.repository }}; SEND_BACK, nothing rendered/published"
+          if [ -z "$CANONICAL_SSH_KEY" ]; then
+            echo "::error::CANONICAL_SSH_KEY secret missing on ${{ github.repository }}; SEND_BACK, nothing rendered/published"
             exit 1
           fi
-          echo "CANONICAL_READ_PAT present (name only)"
+          echo "CANONICAL_SSH_KEY present (name only)"
       - name: Checkout canonical source at main HEAD (SHA-exact sync)
         uses: actions/checkout@v4
         with:
           repository: justjay472026/video-pipeline
           ref: main
-          token: ${{ secrets.CANONICAL_READ_PAT }}
+          ssh-key: ${{ secrets.CANONICAL_SSH_KEY }}
           path: canonical
       - name: Record canonical SHA + gate presence
         working-directory: canonical
