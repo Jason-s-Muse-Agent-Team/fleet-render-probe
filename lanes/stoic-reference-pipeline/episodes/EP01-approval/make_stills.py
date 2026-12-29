@@ -40,13 +40,22 @@ def render(seed_text, w, h, label=""):
         d=ImageDraw.Draw(img); d.rectangle([0,0,w,int(h*0.16)],fill=(150,10,10))
         d.text((w//2,int(h*0.08)),label,fill=(255,255,255),anchor="mm")
     return img
-manifest=[]
+manifest=[]; _seen=[]
+def _ham(a,b): return bin(int(a,16)^int(b,16)).count("1")
+def render_unique(seed,w,h,label=""):
+    for salt in range(50):
+        img=render(seed if salt==0 else f"{seed} variant{salt}",w,h,label)
+        import io; buf=io.BytesIO(); img.save(buf,format="JPEG",quality=88); buf.seek(0)
+        ph=dhash(Image.open(buf))
+        if all(_ham(ph,x)>10 for x in _seen):
+            _seen.append(ph); return img
+    raise SystemExit(f"SEND_BACK: cannot make unique still for {seed}")
 for num,desc in cues:
-    img=render(desc,1920,1080); f=OUT/f"still-{int(num):02d}.jpg"; img.save(f,quality=88)
+    img=render_unique(desc,1920,1080); f=OUT/f"still-{int(num):02d}.jpg"; img.save(f,quality=88)
     manifest.append({"id":f"still-{int(num):02d}","path":f"stills/{f.name}","cue":int(num),"desc":desc,
       "sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"phash":dhash(Image.open(f)),"placeholder":True})
 for i,label in enumerate(["DO NOTHING FIRST","CUT THE LEASH","STAY QUIET. WIN."],1):
-    img=render(f"short{i}{label}",1080,1920,label); f=OUT/f"short-{i}-thumb.jpg"; img.save(f,quality=88)
+    img=render_unique(f"short{i}{label}",1080,1920,label); f=OUT/f"short-{i}-thumb.jpg"; img.save(f,quality=88)
     manifest.append({"id":f"short-{i}-thumb","path":f"stills/{f.name}","cue":f"short{i}","desc":label,
       "sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"phash":dhash(Image.open(f)),"placeholder":True})
 (H/"manifest.json").write_text(json.dumps({"episode":"EP01-approval","assets":manifest},indent=2))
