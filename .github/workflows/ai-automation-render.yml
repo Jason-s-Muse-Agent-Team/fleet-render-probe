@@ -1,0 +1,80 @@
+name: AI Automation Render (real: VoiceForge -> FIT -> exact 4K -> 3-judge -> private+12h Studio)
+# Gene Dodaro watchdog/render seat 2026-12-29. Not a probe: render mode
+# synthesizes via VoiceForge only, inserts FIT pieces, burns captions,
+# measures -14 LUFS / TP<=-1. Schedule fires once 2026-12-30 03:05 ET
+# (08:05 UTC); date guard makes later years no-op. E93/E96/E97/E121
+# dispatch only if packet gates PASS, else SEND_BACK hold.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: check=gates only, render=PASS packets render, upload=judge-PASS private+12h
+        type: choice
+        options: [check, render, upload]
+        default: check
+      packet:
+        description: Packet for upload mode
+        default: lanes/ai-automation/packets/e121.json
+  schedule:
+    - cron: "5 8 30 12 *"
+permissions:
+  contents: read
+concurrency:
+  group: ai-automation-render
+  cancel-in-progress: false
+env:
+  LANE: lanes/ai-automation
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Date guard (schedule = 2026-12-30 03:05 ET only)
+        if: github.event_name == 'schedule'
+        run: |
+          [ "$(date -u +%F)" = "2026-12-30" ] || { echo "SEND_BACK hold: not 2026-12-30"; exit 0; }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Gate + judge tests
+        run: python3 -m unittest discover -s "$LANE/tests" -v
+      - name: Packet gates E93/E96/E97/E121 (PASS dispatch, else SEND_BACK hold)
+        run: python3 "$LANE/scripts/dispatch.py" --check-only | tee dispatch-verdicts.jsonl
+      - name: Checkout VoiceForge (org, TTS only through it)
+        if: inputs.mode == 'render' || github.event_name == 'schedule'
+        uses: actions/checkout@v4
+        with:
+          repository: Jason-s-Muse-Agent-Team/voiceforge
+          path: voiceforge
+          token: ${{ secrets.VOICEFORGE_REPO_TOKEN }}
+      - name: Render PASS packets only (VoiceForge least-used $0, FIT, captions 60, -14 LUFS TP<=-1, exact 4K, 3 Shorts)
+        if: inputs.mode == 'render' || github.event_name == 'schedule'
+        env:
+          VOICEFORGE_DIR: ${{ github.workspace }}/voiceforge
+          VF_GEMINI_KEYS_FILE: ${{ runner.temp }}/voiceforge-keys.env
+          VF_KEYS: ${{ secrets.VF_GEMINI_KEYS }}
+        run: |
+          umask 077; printf '%s' "$VF_KEYS" > "$VF_GEMINI_KEYS_FILE"
+          python3 "$LANE/scripts/dispatch.py" | tee dispatch-render.jsonl
+          rm -f "$VF_GEMINI_KEYS_FILE"
+      - name: Upload private + 12h checker (judge PASS bound to hash only), Studio finish packet out
+        if: inputs.mode == 'upload'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          pip install -q google-api-python-client google-auth
+          EP=$(python3 -c "import json;print(json.load(open('${{ inputs.packet }}'))['episode_id'])")
+          python3 "$LANE/scripts/upload.py" "${{ inputs.packet }}" "$LANE/out/$EP/$EP-4k.mp4" "$LANE/registry/dedupe-ledger.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ai-automation-output
+          path: |
+            dispatch-verdicts.jsonl
+            dispatch-render.jsonl
+            lanes/ai-automation/out/
+          if-no-files-found: ignore
