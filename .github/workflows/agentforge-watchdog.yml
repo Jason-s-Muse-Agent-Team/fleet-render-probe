@@ -1,0 +1,27 @@
+name: agentforge-watchdog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+permissions:
+  contents: read
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests + queue/state watchdog
+        working-directory: agentforge
+        run: |
+          python3 -m unittest tests.test_runner -v
+          python3 runner.py --watchdog | tee watchdog.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agentforge-watchdog-${{ github.run_id }}
+          path: agentforge/watchdog.json
+          if-no-files-found: warn
