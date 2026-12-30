@@ -1,0 +1,39 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:50.47,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: Google blog Dec 29
+Dialogue: 0,0:00:00.00,0:00:02.29,Cap,,0,0,0,,{\k43}Caller {\k31}one, {\k43}Priya, {\k25}you {\k31}work {\k19}in {\k37}cloud
+Dialogue: 0,0:00:02.29,0:00:04.88,Cap,,0,0,0,,{\k62}security. {\k68}Standalone {\k49}testing {\k80}environment,
+Dialogue: 0,0:00:04.88,0:00:07.60,Cap,,0,0,0,,{\k56}employee {\k68}credential {\k12}— {\k31}what {\k19}do {\k25}you {\k37}hear, {\k25}and
+Dialogue: 0,0:00:07.60,0:00:09.45,Cap,,0,0,0,,{\k31}what {\k19}do {\k25}you {\k43}refuse {\k19}to {\k49}assume?
+Dialogue: 0,0:00:09.95,0:00:12.27,Cap,,0,0,0,,{\k22}Two {\k59}boundaries {\k38}failed {\k16}in {\k54}sequence, {\k43}Victor.
+Dialogue: 0,0:00:12.27,0:00:14.64,Cap,,0,0,0,,{\k59}Standalone {\k16}is {\k48}supposed {\k16}to {\k27}mean {\k54}isolated, {\k16}so
+Dialogue: 0,0:00:14.64,0:00:16.74,Cap,,0,0,0,,{\k11}a {\k59}compromise {\k32}there {\k38}should {\k22}not {\k38}become {\k11}a
+Dialogue: 0,0:00:16.74,0:00:18.84,Cap,,0,0,0,,{\k59}compromise {\k65}everywhere. {\k22}And {\k16}an {\k48}employee
+Dialogue: 0,0:00:18.84,0:00:21.21,Cap,,0,0,0,,{\k59}credential {\k75}vulnerability {\k32}means {\k48}identity {\k22}was
+Dialogue: 0,0:00:21.21,0:00:22.83,Cap,,0,0,0,,{\k22}the {\k32}door, {\k16}or {\k16}at {\k32}least {\k11}a {\k32}door.
+Dialogue: 0,0:00:22.83,0:00:24.71,Cap,,0,0,0,,{\k22}But {\k11}I {\k38}refuse {\k16}to {\k38}assume {\k16}an {\k48}insider.
+Dialogue: 0,0:00:24.71,0:00:27.14,Cap,,0,0,0,,{\k38}Google {\k27}said {\k16}no {\k32}signs {\k16}of {\k43}insider {\k70}involvement,
+Dialogue: 0,0:00:27.14,0:00:29.45,Cap,,0,0,0,,{\k22}and {\k11}a {\k38}stolen {\k16}or {\k38}abused {\k59}credential {\k16}is {\k22}not {\k11}a
+Dialogue: 0,0:00:29.45,0:00:31.82,Cap,,0,0,0,,{\k54}malicious {\k54}employee. {\k11}I {\k27}also {\k38}refuse {\k16}to {\k38}assume
+Dialogue: 0,0:00:31.82,0:00:33.76,Cap,,0,0,0,,{\k22}the {\k48}attacker {\k22}got {\k59}everything {\k16}in {\k27}that
+Dialogue: 0,0:00:33.76,0:00:36.18,Cap,,0,0,0,,{\k70}environment. {\k38}Copies {\k16}of {\k27}code {\k27}from {\k48}versions {\k16}of
+Dialogue: 0,0:00:36.18,0:00:38.12,Cap,,0,0,0,,{\k22}two {\k38}models {\k32}tells {\k16}me {\k54}something {\k32}left.
+Dialogue: 0,0:00:38.12,0:00:40.06,Cap,,0,0,0,,{\k16}It {\k27}does {\k22}not {\k27}tell {\k16}me {\k22}how {\k32}much, {\k32}which
+Dialogue: 0,0:00:40.06,0:00:42.43,Cap,,0,0,0,,{\k54}versions, {\k16}or {\k43}whether {\k16}it {\k22}was {\k48}complete {\k38}enough
+Dialogue: 0,0:00:42.43,0:00:44.70,Cap,,0,0,0,,{\k16}to {\k43}rebuild {\k54}anything. {\k32}Code, {\k81}configuration,
+Dialogue: 0,0:00:44.70,0:00:46.80,Cap,,0,0,0,,{\k22}and {\k43}weights {\k22}are {\k54}different {\k43}assets, {\k27}with
+Dialogue: 0,0:00:46.80,0:00:48.90,Cap,,0,0,0,,{\k54}different {\k75}consequences, {\k22}and {\k38}Google {\k22}has
+Dialogue: 0,0:00:48.90,0:00:49.97,Cap,,0,0,0,,{\k54}confirmed {\k27}only {\k27}one.
