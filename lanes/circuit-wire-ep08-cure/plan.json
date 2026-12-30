@@ -1,0 +1,129 @@
+[
+ {
+  "img": "b01-c01-headline.jpg",
+  "start": 0.0,
+  "end": 28.782,
+  "turns": [
+   "turn01"
+  ],
+  "credit": "Google blog Dec 29"
+ },
+ {
+  "img": "b02-p01-spine.jpg",
+  "start": 28.782,
+  "end": 68.614,
+  "turns": [
+   "turn02"
+  ],
+  "credit": "Google blog Dec 29"
+ },
+ {
+  "img": "b03-c03-8k.jpg",
+  "start": 68.614,
+  "end": 109.316,
+  "turns": [
+   "turn03"
+  ],
+  "credit": "SEC EDGAR Alphabet 8-K"
+ },
+ {
+  "img": "b04-p02-boundaries.jpg",
+  "start": 109.316,
+  "end": 159.79,
+  "turns": [
+   "turn04",
+   "turn05"
+  ],
+  "credit": "Google blog Dec 29"
+ },
+ {
+  "img": "b05-p05-weights-search.jpg",
+  "start": 159.79,
+  "end": 166.526,
+  "turns": [
+   "turn06"
+  ],
+  "credit": "SEC EDGAR / Google"
+ },
+ {
+  "img": "b06-p06-code-vs-weights.jpg",
+  "start": 166.526,
+  "end": 194.708,
+  "turns": [
+   "turn07"
+  ],
+  "credit": "Our explainer - Google / SEC"
+ },
+ {
+  "img": "b07-c04-denials.jpg",
+  "start": 194.708,
+  "end": 221.082,
+  "turns": [
+   "turn08"
+  ],
+  "credit": "Google blog Dec 29"
+ },
+ {
+  "img": "b08-p07-hydrogen-carbon.jpg",
+  "start": 221.082,
+  "end": 227.122,
+  "turns": [
+   "turn09"
+  ],
+  "credit": "MacRumors Dec 29"
+ },
+ {
+  "img": "b09-c05-saif.jpg",
+  "start": 227.122,
+  "end": 263.72,
+  "turns": [
+   "turn10"
+  ],
+  "credit": "Google blog Dec 29"
+ },
+ {
+  "img": "b10-apple-siri.jpg",
+  "start": 263.72,
+  "end": 299.933,
+  "turns": [
+   "turn11"
+  ],
+  "credit": "MacRumors Dec 29"
+ },
+ {
+  "img": "b11-watch-verbs.jpg",
+  "start": 299.933,
+  "end": 312.787,
+  "turns": [
+   "turn12"
+  ],
+  "credit": "Our analysis - Google"
+ },
+ {
+  "img": "b12-watch-competitors.jpg",
+  "start": 312.787,
+  "end": 322.973,
+  "turns": [
+   "turn13"
+  ],
+  "credit": "Our analysis"
+ },
+ {
+  "img": "b13-p08-summary.jpg",
+  "start": 322.973,
+  "end": 351.924,
+  "turns": [
+   "turn14"
+  ],
+  "credit": "Google + SEC EDGAR"
+ },
+ {
+  "img": "b14-cta.jpg",
+  "start": 351.924,
+  "end": 379.615,
+  "turns": [
+   "turn15"
+  ],
+  "credit": "THE CIRCUIT WIRE"
+ }
+]
