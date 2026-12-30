@@ -1,0 +1,215 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.70,Cap,,0,0,0,,{\k47}Welcome {\k18}to {\k23}The {\k47}Circuit {\k35}Wire.
+Dialogue: 0,0:00:01.70,0:00:03.99,Cap,,0,0,0,,{\k23}I'm {\k41}Victor {\k41}Locke. {\k18}On {\k59}Christmas {\k23}Eve {\k23}and
+Dialogue: 0,0:00:03.99,0:00:06.57,Cap,,0,0,0,,{\k59}Christmas {\k29}Day, {\k53}somebody {\k23}got {\k41}inside {\k12}a {\k41}Google
+Dialogue: 0,0:00:06.57,0:00:08.92,Cap,,0,0,0,,{\k47}testing {\k70}environment {\k23}and {\k41}walked {\k23}out {\k29}with
+Dialogue: 0,0:00:08.92,0:00:11.32,Cap,,0,0,0,,{\k41}copies {\k18}of {\k29}code {\k29}from {\k23}two {\k41}Gemini {\k12}4 {\k47}models.
+Dialogue: 0,0:00:11.32,0:00:13.79,Cap,,0,0,0,,{\k41}Google {\k29}told {\k23}the {\k41}public {\k59}yesterday {\k53}morning.
+Dialogue: 0,0:00:13.79,0:00:16.08,Cap,,0,0,0,,{\k53}Alphabet {\k29}told {\k23}the {\k23}SEC {\k18}it {\k23}was {\k59}material.
+Dialogue: 0,0:00:16.08,0:00:18.25,Cap,,0,0,0,,{\k23}And {\k23}the {\k23}one {\k53}question {\k59}everybody {\k35}wants
+Dialogue: 0,0:00:18.25,0:00:20.71,Cap,,0,0,0,,{\k53}answered {\k12}— {\k23}did {\k23}the {\k35}model {\k47}weights {\k18}go {\k23}too {\k12}—
+Dialogue: 0,0:00:20.71,0:00:22.71,Cap,,0,0,0,,{\k41}Google {\k23}has {\k23}not {\k59}answered. {\k23}Not {\k29}yes.
+Dialogue: 0,0:00:22.71,0:00:25.11,Cap,,0,0,0,,{\k23}Not {\k23}no. {\k53}Silence. {\k18}We {\k53}separate {\k29}what {\k41}Google
+Dialogue: 0,0:00:25.11,0:00:27.58,Cap,,0,0,0,,{\k53}claimed, {\k18}in {\k53}writing, {\k29}from {\k29}what {\k41}nobody {\k23}has
+Dialogue: 0,0:00:27.58,0:00:28.28,Cap,,0,0,0,,{\k41}tested {\k29}yet.
+Dialogue: 0,0:00:28.78,0:00:31.46,Cap,,0,0,0,,{\k31}Here {\k19}is {\k25}the {\k44}spine, {\k31}from {\k56}Google's {\k25}own {\k37}post,
+Dialogue: 0,0:00:31.46,0:00:33.52,Cap,,0,0,0,,{\k56}December {\k87}twenty-ninth, {\k31}nine {\k31}a.m.
+Dialogue: 0,0:00:33.52,0:00:36.20,Cap,,0,0,0,,{\k56}Eastern. {\k69}Intrusion, {\k56}December {\k87}twenty-fourth
+Dialogue: 0,0:00:36.20,0:00:39.00,Cap,,0,0,0,,{\k25}and {\k87}twenty-fifth. {\k12}A {\k69}standalone {\k37}cloud {\k50}testing
+Dialogue: 0,0:00:39.00,0:00:41.19,Cap,,0,0,0,,{\k75}environment {\k50}hosting {\k44}Gemini {\k50}models.
+Dialogue: 0,0:00:41.19,0:00:43.55,Cap,,0,0,0,,{\k12}A {\k87}vulnerability {\k62}involving {\k19}an {\k56}employee
+Dialogue: 0,0:00:43.55,0:00:45.92,Cap,,0,0,0,,{\k75}credential. {\k44}Copies {\k19}of {\k31}code {\k37}taken {\k31}from
+Dialogue: 0,0:00:45.92,0:00:48.60,Cap,,0,0,0,,{\k56}versions {\k19}of {\k44}Gemini {\k12}4 {\k56}Hydrogen {\k25}and {\k44}Gemini {\k12}4
+Dialogue: 0,0:00:48.60,0:00:51.28,Cap,,0,0,0,,{\k50}Carbon. {\k44}Google {\k31}says {\k19}it {\k50}blocked {\k25}the {\k50}access,
+Dialogue: 0,0:00:51.28,0:00:53.65,Cap,,0,0,0,,{\k25}and {\k25}law {\k75}enforcement {\k19}is {\k93}investigating.
+Dialogue: 0,0:00:53.65,0:00:56.08,Cap,,0,0,0,,{\k25}The {\k44}Times, {\k44}citing {\k25}the {\k62}Financial {\k44}Times,
+Dialogue: 0,0:00:56.08,0:00:58.58,Cap,,0,0,0,,{\k50}reports {\k25}the {\k25}FBI {\k19}is {\k62}involved; {\k25}the {\k44}bureau
+Dialogue: 0,0:00:58.58,0:01:00.57,Cap,,0,0,0,,{\k37}would {\k50}neither {\k50}confirm {\k25}nor {\k37}deny.
+Dialogue: 0,0:01:00.57,0:01:02.69,Cap,,0,0,0,,{\k44}Notice {\k25}the {\k44}words. {\k44}Copies {\k19}of {\k37}code.
+Dialogue: 0,0:01:02.69,0:01:04.69,Cap,,0,0,0,,{\k25}Not {\k56}weights. {\k25}Not {\k56}customer {\k37}data.
+Dialogue: 0,0:01:04.69,0:01:07.43,Cap,,0,0,0,,{\k25}Not {\k12}a {\k37}named {\k56}country, {\k25}not {\k12}a {\k37}named {\k44}group, {\k25}not
+Dialogue: 0,0:01:07.43,0:01:08.11,Cap,,0,0,0,,{\k19}an {\k50}amount.
+Dialogue: 0,0:01:08.61,0:01:11.75,Cap,,0,0,0,,{\k50}Second {\k71}document. {\k64}Alphabet {\k43}filed {\k14}a {\k36}Form {\k36}8-K,
+Dialogue: 0,0:01:11.75,0:01:14.39,Cap,,0,0,0,,{\k36}Item {\k43}1.05, {\k64}accepted {\k21}by {\k43}EDGAR {\k21}at {\k36}nine
+Dialogue: 0,0:01:14.39,0:01:17.17,Cap,,0,0,0,,{\k86}twenty-four {\k71}yesterday {\k57}morning {\k64}Eastern,
+Dialogue: 0,0:01:17.17,0:01:20.09,Cap,,0,0,0,,{\k50}period {\k21}of {\k50}report {\k64}December {\k107}twenty-fourth.
+Dialogue: 0,0:01:20.09,0:01:22.94,Cap,,0,0,0,,{\k36}Item {\k36}1.05 {\k21}is {\k29}the {\k64}material {\k100}cybersecurity
+Dialogue: 0,0:01:22.94,0:01:26.01,Cap,,0,0,0,,{\k64}incident {\k43}item. {\k71}Companies {\k21}do {\k29}not {\k29}use {\k21}it {\k29}for
+Dialogue: 0,0:01:26.01,0:01:28.86,Cap,,0,0,0,,{\k57}trivia. {\k36}They {\k29}use {\k21}it {\k36}when {\k21}an {\k64}incident {\k21}is
+Dialogue: 0,0:01:28.86,0:01:31.57,Cap,,0,0,0,,{\k71}material, {\k21}or {\k78}reasonably {\k50}likely {\k21}to {\k29}be.
+Dialogue: 0,0:01:31.57,0:01:34.20,Cap,,0,0,0,,{\k21}So {\k43}claim {\k36}one, {\k57}tested: {\k36}this {\k29}was {\k29}not {\k14}a
+Dialogue: 0,0:01:34.20,0:01:37.13,Cap,,0,0,0,,{\k71}blog-post {\k50}shrug. {\k50}Google {\k29}put {\k14}a {\k78}securities
+Dialogue: 0,0:01:37.13,0:01:40.12,Cap,,0,0,0,,{\k50}filing {\k50}behind {\k21}it {\k50}within {\k43}about {\k86}twenty-four
+Dialogue: 0,0:01:40.12,0:01:43.11,Cap,,0,0,0,,{\k64}minutes. {\k29}And {\k57}experts {\k36}told {\k57}Reuters {\k36}this {\k21}is
+Dialogue: 0,0:01:43.11,0:01:46.18,Cap,,0,0,0,,{\k29}the {\k43}first {\k71}disclosed {\k43}theft {\k21}of {\k21}AI {\k78}technology
+Dialogue: 0,0:01:46.18,0:01:48.82,Cap,,0,0,0,,{\k36}from {\k14}a {\k43}major {\k57}Silicon {\k50}Valley {\k64}company.
+Dialogue: 0,0:01:49.32,0:01:51.60,Cap,,0,0,0,,{\k43}Caller {\k31}one, {\k43}Priya, {\k25}you {\k31}work {\k19}in {\k37}cloud
+Dialogue: 0,0:01:51.60,0:01:54.20,Cap,,0,0,0,,{\k62}security. {\k68}Standalone {\k49}testing {\k80}environment,
+Dialogue: 0,0:01:54.20,0:01:56.91,Cap,,0,0,0,,{\k56}employee {\k68}credential {\k12}— {\k31}what {\k19}do {\k25}you {\k37}hear, {\k25}and
+Dialogue: 0,0:01:56.91,0:01:58.77,Cap,,0,0,0,,{\k31}what {\k19}do {\k25}you {\k43}refuse {\k19}to {\k49}assume?
+Dialogue: 0,0:01:59.27,0:02:01.58,Cap,,0,0,0,,{\k22}Two {\k59}boundaries {\k38}failed {\k16}in {\k54}sequence, {\k43}Victor.
+Dialogue: 0,0:02:01.58,0:02:03.95,Cap,,0,0,0,,{\k59}Standalone {\k16}is {\k48}supposed {\k16}to {\k27}mean {\k54}isolated, {\k16}so
+Dialogue: 0,0:02:03.95,0:02:06.06,Cap,,0,0,0,,{\k11}a {\k59}compromise {\k32}there {\k38}should {\k22}not {\k38}become {\k11}a
+Dialogue: 0,0:02:06.06,0:02:08.16,Cap,,0,0,0,,{\k59}compromise {\k65}everywhere. {\k22}And {\k16}an {\k48}employee
+Dialogue: 0,0:02:08.16,0:02:10.53,Cap,,0,0,0,,{\k59}credential {\k75}vulnerability {\k32}means {\k48}identity {\k22}was
+Dialogue: 0,0:02:10.53,0:02:12.14,Cap,,0,0,0,,{\k22}the {\k32}door, {\k16}or {\k16}at {\k32}least {\k11}a {\k32}door.
+Dialogue: 0,0:02:12.14,0:02:14.03,Cap,,0,0,0,,{\k22}But {\k11}I {\k38}refuse {\k16}to {\k38}assume {\k16}an {\k48}insider.
+Dialogue: 0,0:02:14.03,0:02:16.45,Cap,,0,0,0,,{\k38}Google {\k27}said {\k16}no {\k32}signs {\k16}of {\k43}insider {\k70}involvement,
+Dialogue: 0,0:02:16.45,0:02:18.77,Cap,,0,0,0,,{\k22}and {\k11}a {\k38}stolen {\k16}or {\k38}abused {\k59}credential {\k16}is {\k22}not {\k11}a
+Dialogue: 0,0:02:18.77,0:02:21.14,Cap,,0,0,0,,{\k54}malicious {\k54}employee. {\k11}I {\k27}also {\k38}refuse {\k16}to {\k38}assume
+Dialogue: 0,0:02:21.14,0:02:23.08,Cap,,0,0,0,,{\k22}the {\k48}attacker {\k22}got {\k59}everything {\k16}in {\k27}that
+Dialogue: 0,0:02:23.08,0:02:25.50,Cap,,0,0,0,,{\k70}environment. {\k38}Copies {\k16}of {\k27}code {\k27}from {\k48}versions {\k16}of
+Dialogue: 0,0:02:25.50,0:02:27.44,Cap,,0,0,0,,{\k22}two {\k38}models {\k32}tells {\k16}me {\k54}something {\k32}left.
+Dialogue: 0,0:02:27.44,0:02:29.38,Cap,,0,0,0,,{\k16}It {\k27}does {\k22}not {\k27}tell {\k16}me {\k22}how {\k32}much, {\k32}which
+Dialogue: 0,0:02:29.38,0:02:31.75,Cap,,0,0,0,,{\k54}versions, {\k16}or {\k43}whether {\k16}it {\k22}was {\k48}complete {\k38}enough
+Dialogue: 0,0:02:31.75,0:02:34.01,Cap,,0,0,0,,{\k16}to {\k43}rebuild {\k54}anything. {\k32}Code, {\k81}configuration,
+Dialogue: 0,0:02:34.01,0:02:36.11,Cap,,0,0,0,,{\k22}and {\k43}weights {\k22}are {\k54}different {\k43}assets, {\k27}with
+Dialogue: 0,0:02:36.11,0:02:38.21,Cap,,0,0,0,,{\k54}different {\k75}consequences, {\k22}and {\k38}Google {\k22}has
+Dialogue: 0,0:02:38.21,0:02:39.29,Cap,,0,0,0,,{\k54}confirmed {\k27}only {\k27}one.
+Dialogue: 0,0:02:39.79,0:02:41.44,Cap,,0,0,0,,{\k21}Stay {\k13}on {\k21}that {\k55}distinction, {\k34}because {\k21}this
+Dialogue: 0,0:02:41.44,0:02:43.31,Cap,,0,0,0,,{\k42}episode's {\k25}title {\k21}asks {\k25}about {\k38}weights, {\k17}and {\k17}the
+Dialogue: 0,0:02:43.31,0:02:45.14,Cap,,0,0,0,,{\k38}audience {\k30}should {\k21}hear {\k17}why {\k13}it {\k13}is {\k8}a {\k42}question,
+Dialogue: 0,0:02:45.14,0:02:46.03,Cap,,0,0,0,,{\k17}not {\k8}a {\k38}headline {\k25}fact.
+Dialogue: 0,0:02:46.53,0:02:48.21,Cap,,0,0,0,,{\k32}Because {\k32}neither {\k32}primary {\k36}document {\k20}says {\k16}the
+Dialogue: 0,0:02:48.21,0:02:49.93,Cap,,0,0,0,,{\k20}word {\k36}weights. {\k16}Not {\k16}the {\k28}Google {\k24}post, {\k16}not {\k16}the
+Dialogue: 0,0:02:49.93,0:02:51.57,Cap,,0,0,0,,{\k32}filing. {\k12}If {\k32}weights {\k20}were {\k40}confirmed {\k28}taken,
+Dialogue: 0,0:02:51.57,0:02:53.25,Cap,,0,0,0,,{\k20}that {\k12}is {\k8}a {\k40}different {\k36}category {\k12}of {\k24}loss: {\k16}the
+Dialogue: 0,0:02:53.25,0:02:55.05,Cap,,0,0,0,,{\k32}trained {\k44}parameters {\k48}themselves, {\k16}the {\k40}expensive
+Dialogue: 0,0:02:55.05,0:02:56.57,Cap,,0,0,0,,{\k24}part, {\k16}the {\k20}part {\k16}you {\k28}cannot {\k36}recreate {\k12}by
+Dialogue: 0,0:02:56.57,0:02:58.05,Cap,,0,0,0,,{\k32}reading {\k28}source {\k24}code. {\k12}If {\k32}weights {\k20}were
+Dialogue: 0,0:02:58.05,0:02:59.65,Cap,,0,0,0,,{\k40}confirmed {\k24}safe, {\k28}Google {\k24}could {\k16}say {\k12}so {\k16}and
+Dialogue: 0,0:02:59.65,0:03:01.13,Cap,,0,0,0,,{\k28}shrink {\k20}this {\k28}story. {\k20}They {\k16}did {\k36}neither.
+Dialogue: 0,0:03:01.13,0:03:02.77,Cap,,0,0,0,,{\k20}That {\k24}could {\k20}mean {\k16}the {\k56}investigation {\k28}cannot
+Dialogue: 0,0:03:02.77,0:03:04.57,Cap,,0,0,0,,{\k20}rule {\k12}it {\k16}out {\k20}yet. {\k12}It {\k24}could {\k20}mean {\k16}the {\k28}answer {\k12}is
+Dialogue: 0,0:03:04.57,0:03:06.13,Cap,,0,0,0,,{\k40}sensitive {\k24}while {\k16}law {\k48}enforcement {\k28}works.
+Dialogue: 0,0:03:06.13,0:03:07.85,Cap,,0,0,0,,{\k12}It {\k24}could {\k20}mean {\k16}the {\k20}code {\k20}that {\k20}left {\k24}makes {\k16}the
+Dialogue: 0,0:03:07.85,0:03:09.29,Cap,,0,0,0,,{\k36}question {\k20}less {\k24}clean {\k20}than {\k16}yes {\k12}or {\k16}no.
+Dialogue: 0,0:03:09.29,0:03:10.45,Cap,,0,0,0,,{\k16}All {\k24}three {\k16}are {\k60}possibilities.
+Dialogue: 0,0:03:10.45,0:03:12.25,Cap,,0,0,0,,{\k20}None {\k12}is {\k40}evidence. {\k16}The {\k28}honest {\k36}sentence {\k12}is {\k16}the
+Dialogue: 0,0:03:12.25,0:03:13.97,Cap,,0,0,0,,{\k56}uncomfortable {\k20}one: {\k16}the {\k32}weights {\k36}question {\k12}is
+Dialogue: 0,0:03:13.97,0:03:14.21,Cap,,0,0,0,,{\k24}open.
+Dialogue: 0,0:03:14.71,0:03:16.69,Cap,,0,0,0,,{\k18}Now {\k18}the {\k40}denials, {\k35}because {\k88}claim-versus-tested
+Dialogue: 0,0:03:16.69,0:03:18.45,Cap,,0,0,0,,{\k22}cuts {\k22}both {\k26}ways. {\k31}Google {\k22}said {\k13}no {\k26}signs {\k13}of
+Dialogue: 0,0:03:18.45,0:03:20.26,Cap,,0,0,0,,{\k26}model {\k48}tampering. {\k13}No {\k35}insider {\k57}involvement.
+Dialogue: 0,0:03:20.26,0:03:22.25,Cap,,0,0,0,,{\k13}No {\k57}unauthorized {\k31}access {\k13}to {\k44}customer, {\k26}user, {\k13}or
+Dialogue: 0,0:03:22.25,0:03:23.92,Cap,,0,0,0,,{\k40}training {\k26}data. {\k13}No {\k48}indication {\k26}other {\k13}or
+Dialogue: 0,0:03:23.92,0:03:25.37,Cap,,0,0,0,,{\k48}unreleased {\k31}models {\k22}were {\k44}accessed.
+Dialogue: 0,0:03:25.37,0:03:26.65,Cap,,0,0,0,,{\k40}Products {\k44}operating {\k44}normally.
+Dialogue: 0,0:03:26.65,0:03:28.50,Cap,,0,0,0,,{\k35}Strong, {\k40}specific {\k40}denials, {\k18}and {\k22}they {\k31}narrow
+Dialogue: 0,0:03:28.50,0:03:29.96,Cap,,0,0,0,,{\k18}the {\k26}blast {\k31}radius {\k9}— {\k13}if {\k22}they {\k26}hold.
+Dialogue: 0,0:03:29.96,0:03:31.68,Cap,,0,0,0,,{\k22}What {\k26}would {\k31}change {\k26}them? {\k9}A {\k26}later {\k31}filing
+Dialogue: 0,0:03:31.68,0:03:33.35,Cap,,0,0,0,,{\k40}amending {\k18}the {\k31}scope. {\k9}A {\k71}law-enforcement
+Dialogue: 0,0:03:33.35,0:03:34.59,Cap,,0,0,0,,{\k44}statement {\k31}naming {\k9}a {\k40}suspect.
+Dialogue: 0,0:03:34.59,0:03:36.17,Cap,,0,0,0,,{\k18}The {\k22}code {\k31}itself {\k44}appearing {\k44}somewhere
+Dialogue: 0,0:03:36.17,0:03:37.94,Cap,,0,0,0,,{\k53}verifiable. {\k26}Until {\k26}then, {\k18}the {\k35}denials {\k18}are
+Dialogue: 0,0:03:37.94,0:03:39.88,Cap,,0,0,0,,{\k40}Google's {\k31}stated {\k44}position, {\k18}not {\k62}independently
+Dialogue: 0,0:03:39.88,0:03:40.58,Cap,,0,0,0,,{\k40}verified {\k31}truth.
+Dialogue: 0,0:03:41.08,0:03:42.87,Cap,,0,0,0,,{\k32}Caller {\k23}two, {\k37}Marcus, {\k18}you {\k27}build {\k14}on {\k27}these
+Dialogue: 0,0:03:42.87,0:03:44.10,Cap,,0,0,0,,{\k32}models {\k18}and {\k23}hold {\k18}the {\k32}stock.
+Dialogue: 0,0:03:44.10,0:03:45.98,Cap,,0,0,0,,{\k27}Which {\k32}denial {\k37}matters {\k27}most, {\k18}and {\k27}which {\k18}gap
+Dialogue: 0,0:03:45.98,0:03:46.62,Cap,,0,0,0,,{\k27}keeps {\k18}you {\k18}up?
+Dialogue: 0,0:03:47.12,0:03:48.96,Cap,,0,0,0,,{\k17}The {\k38}customer {\k17}and {\k38}training {\k21}data {\k34}denial, {\k17}and
+Dialogue: 0,0:03:48.96,0:03:50.88,Cap,,0,0,0,,{\k13}it {\k13}is {\k17}not {\k30}close. {\k13}If {\k21}user {\k21}data {\k17}had {\k26}gone, {\k21}this
+Dialogue: 0,0:03:50.88,0:03:52.72,Cap,,0,0,0,,{\k26}stops {\k26}being {\k13}an {\k94}intellectual-property {\k26}story
+Dialogue: 0,0:03:52.72,0:03:54.47,Cap,,0,0,0,,{\k17}and {\k34}becomes {\k9}a {\k26}trust {\k17}and {\k47}regulatory {\k26}story
+Dialogue: 0,0:03:54.47,0:03:56.31,Cap,,0,0,0,,{\k47}overnight. {\k30}Google {\k30}saying {\k13}no {\k26}signs {\k13}of {\k26}that,
+Dialogue: 0,0:03:56.31,0:03:57.97,Cap,,0,0,0,,{\k13}in {\k38}writing, {\k30}beside {\k9}a {\k77}material-incident
+Dialogue: 0,0:03:57.97,0:03:59.72,Cap,,0,0,0,,{\k34}filing, {\k13}is {\k9}a {\k43}statement {\k21}they {\k21}will {\k21}have {\k13}to
+Dialogue: 0,0:03:59.72,0:04:00.96,Cap,,0,0,0,,{\k21}live {\k26}with. {\k17}The {\k17}gap {\k13}is {\k30}scope.
+Dialogue: 0,0:04:00.96,0:04:02.42,Cap,,0,0,0,,{\k38}Versions {\k13}of {\k38}Hydrogen {\k17}and {\k30}Carbon {\k9}—
+Dialogue: 0,0:04:02.42,0:04:03.78,Cap,,0,0,0,,{\k26}which {\k43}versions? {\k38}Current, {\k30}older,
+Dialogue: 0,0:04:03.78,0:04:05.62,Cap,,0,0,0,,{\k60}experimental? {\k17}How {\k21}much {\k26}code, {\k17}how {\k43}complete?
+Dialogue: 0,0:04:05.62,0:04:07.37,Cap,,0,0,0,,{\k43}MacRumors {\k26}notes {\k38}Hydrogen {\k13}is {\k17}the {\k38}smaller,
+Dialogue: 0,0:04:07.37,0:04:09.29,Cap,,0,0,0,,{\k34}cheaper {\k30}model, {\k26}while {\k30}Carbon {\k13}is {\k38}Google's {\k21}most
+Dialogue: 0,0:04:09.29,0:04:10.83,Cap,,0,0,0,,{\k43}advanced, {\k21}with {\k30}strong {\k60}cybersecurity
+Dialogue: 0,0:04:10.83,0:04:12.45,Cap,,0,0,0,,{\k60}capabilities. {\k13}So {\k17}the {\k51}competitive {\k21}harm
+Dialogue: 0,0:04:12.45,0:04:14.29,Cap,,0,0,0,,{\k34}depends {\k38}entirely {\k13}on {\k34}answers {\k30}Google {\k17}has {\k17}not
+Dialogue: 0,0:04:14.29,0:04:16.13,Cap,,0,0,0,,{\k30}given. {\k9}A {\k38}fragment {\k13}of {\k47}evaluation {\k21}code {\k13}is {\k13}an
+Dialogue: 0,0:04:16.13,0:04:18.01,Cap,,0,0,0,,{\k64}embarrassment. {\k9}A {\k43}complete, {\k34}current {\k38}codebase
+Dialogue: 0,0:04:18.01,0:04:19.16,Cap,,0,0,0,,{\k13}is {\k9}a {\k38}shortcut {\k17}for {\k9}a {\k30}rival.
+Dialogue: 0,0:04:19.16,0:04:20.96,Cap,,0,0,0,,{\k13}As {\k9}a {\k51}shareholder {\k9}I {\k21}want {\k17}the {\k26}small {\k34}version
+Dialogue: 0,0:04:20.96,0:04:22.71,Cap,,0,0,0,,{\k26}true, {\k26}which {\k13}is {\k17}why {\k9}I {\k30}should {\k17}not {\k26}trust {\k13}my
+Dialogue: 0,0:04:22.71,0:04:23.22,Cap,,0,0,0,,{\k26}first {\k26}read.
+Dialogue: 0,0:04:23.72,0:04:25.36,Cap,,0,0,0,,{\k30}Google {\k22}also {\k34}widened {\k17}the {\k26}lens: {\k34}broader
+Dialogue: 0,0:04:25.36,0:04:27.25,Cap,,0,0,0,,{\k39}attempts {\k13}to {\k34}access, {\k39}distill, {\k17}and {\k47}exfiltrate
+Dialogue: 0,0:04:27.25,0:04:29.01,Cap,,0,0,0,,{\k39}frontier {\k34}models, {\k17}its {\k30}Secure {\k13}AI {\k43}Framework
+Dialogue: 0,0:04:29.01,0:04:30.60,Cap,,0,0,0,,{\k73}countermeasures, {\k47}collective {\k39}defense.
+Dialogue: 0,0:04:30.60,0:04:32.24,Cap,,0,0,0,,{\k34}Tested, {\k22}that {\k34}framing {\k22}does {\k17}two {\k34}things.
+Dialogue: 0,0:04:32.24,0:04:34.09,Cap,,0,0,0,,{\k13}It {\k26}tells {\k17}the {\k26}truth {\k22}that {\k26}model {\k26}theft {\k13}is {\k17}now
+Dialogue: 0,0:04:34.09,0:04:35.21,Cap,,0,0,0,,{\k13}an {\k60}industry-wide {\k39}contest.
+Dialogue: 0,0:04:35.21,0:04:36.76,Cap,,0,0,0,,{\k17}And {\k13}it {\k26}moves {\k17}the {\k43}spotlight {\k22}from {\k17}one
+Dialogue: 0,0:04:36.76,0:04:38.52,Cap,,0,0,0,,{\k43}Christmas {\k47}intrusion, {\k22}with {\k17}one {\k47}credential
+Dialogue: 0,0:04:38.52,0:04:40.33,Cap,,0,0,0,,{\k26}flaw, {\k13}to {\k9}a {\k34}general {\k30}threat {\k39}everyone {\k30}faces.
+Dialogue: 0,0:04:40.33,0:04:42.26,Cap,,0,0,0,,{\k22}Both {\k17}can {\k13}be {\k26}true. {\k22}Hold {\k26}both, {\k34}without {\k34}letting
+Dialogue: 0,0:04:42.26,0:04:43.81,Cap,,0,0,0,,{\k17}the {\k34}general {\k26}frame {\k39}dissolve {\k39}specific
+Dialogue: 0,0:04:43.81,0:04:45.23,Cap,,0,0,0,,{\k69}accountability. {\k39}Somebody {\k22}used {\k13}an
+Dialogue: 0,0:04:45.23,0:04:46.95,Cap,,0,0,0,,{\k86}employee-credential {\k65}vulnerability, {\k13}in {\k9}a
+Dialogue: 0,0:04:46.95,0:04:48.72,Cap,,0,0,0,,{\k34}testing {\k56}environment, {\k22}over {\k9}a {\k39}holiday, {\k17}and
+Dialogue: 0,0:04:48.72,0:04:50.61,Cap,,0,0,0,,{\k30}copied {\k22}code {\k22}from {\k17}two {\k26}named {\k39}frontier {\k34}models.
+Dialogue: 0,0:04:50.61,0:04:52.38,Cap,,0,0,0,,{\k17}One {\k22}more {\k43}boundary: {\k26}Apple {\k22}says {\k22}Siri {\k13}AI {\k13}is
+Dialogue: 0,0:04:52.38,0:04:54.31,Cap,,0,0,0,,{\k39}unlikely {\k13}to {\k13}be {\k43}affected, {\k34}because {\k13}it {\k22}does {\k17}not
+Dialogue: 0,0:04:54.31,0:04:55.86,Cap,,0,0,0,,{\k17}use {\k17}the {\k30}Gemini {\k30}models {\k30}Google {\k30}offers
+Dialogue: 0,0:04:55.86,0:04:57.71,Cap,,0,0,0,,{\k47}customers. {\k22}That {\k13}is {\k34}Apple's {\k30}claim, {\k39}reported
+Dialogue: 0,0:04:57.71,0:04:59.43,Cap,,0,0,0,,{\k13}by {\k47}MacRumors, {\k17}and {\k13}we {\k26}label {\k13}it {\k22}that {\k22}way.
+Dialogue: 0,0:04:59.93,0:05:01.49,Cap,,0,0,0,,{\k26}Watch {\k17}the {\k26}verbs {\k13}in {\k17}the {\k22}next {\k35}update.
+Dialogue: 0,0:05:01.49,0:05:03.22,Cap,,0,0,0,,{\k35}Blocked {\k13}is {\k22}past {\k30}tense. {\k60}Investigating {\k13}is
+Dialogue: 0,0:05:03.22,0:05:05.07,Cap,,0,0,0,,{\k35}present {\k30}tense. {\k13}If {\k13}no {\k26}signs {\k35}becomes {\k13}we {\k22}have
+Dialogue: 0,0:05:05.07,0:05:06.54,Cap,,0,0,0,,{\k52}determined, {\k48}confidence {\k13}is {\k35}rising.
+Dialogue: 0,0:05:06.54,0:05:08.44,Cap,,0,0,0,,{\k13}If {\k39}material {\k22}gets {\k39}amended, {\k13}or {\k17}the {\k26}model {\k22}list
+Dialogue: 0,0:05:08.44,0:05:10.30,Cap,,0,0,0,,{\k30}grows, {\k26}scope {\k13}is {\k35}rising. {\k17}The {\k43}documents {\k22}will
+Dialogue: 0,0:05:10.30,0:05:12.03,Cap,,0,0,0,,{\k22}tell {\k13}us {\k17}the {\k43}direction {\k30}before {\k17}any {\k30}pundit
+Dialogue: 0,0:05:12.03,0:05:12.29,Cap,,0,0,0,,{\k26}does.
+Dialogue: 0,0:05:12.79,0:05:14.85,Cap,,0,0,0,,{\k18}And {\k28}watch {\k23}what {\k55}competitors {\k18}do, {\k18}not {\k23}what {\k23}they
+Dialogue: 0,0:05:14.85,0:05:16.73,Cap,,0,0,0,,{\k23}say. {\k14}If {\k9}a {\k28}rival {\k41}suddenly {\k28}ships {\k46}something
+Dialogue: 0,0:05:16.73,0:05:18.80,Cap,,0,0,0,,{\k23}that {\k28}looks {\k23}like {\k9}a {\k46}shortcut, {\k23}that {\k14}is {\k9}a {\k32}signal
+Dialogue: 0,0:05:18.80,0:05:20.04,Cap,,0,0,0,,{\k14}to {\k60}investigate, {\k18}not {\k32}proof.
+Dialogue: 0,0:05:20.04,0:05:21.88,Cap,,0,0,0,,{\k23}This {\k41}industry {\k41}convicts {\k32}people {\k14}on {\k32}vibes.
+Dialogue: 0,0:05:21.88,0:05:22.47,Cap,,0,0,0,,{\k32}Refuse {\k28}that.
+Dialogue: 0,0:05:22.97,0:05:24.64,Cap,,0,0,0,,{\k18}So, {\k44}confirmed {\k13}by {\k31}Google {\k13}in {\k39}writing: {\k9}a
+Dialogue: 0,0:05:24.64,0:05:26.57,Cap,,0,0,0,,{\k44}Christmas {\k48}intrusion, {\k9}a {\k35}testing {\k57}environment,
+Dialogue: 0,0:05:26.57,0:05:28.54,Cap,,0,0,0,,{\k13}an {\k88}employee-credential {\k66}vulnerability, {\k31}copies
+Dialogue: 0,0:05:28.54,0:05:30.43,Cap,,0,0,0,,{\k13}of {\k22}code {\k22}from {\k39}versions {\k13}of {\k31}Gemini {\k9}4 {\k39}Hydrogen
+Dialogue: 0,0:05:30.43,0:05:32.35,Cap,,0,0,0,,{\k18}and {\k35}Carbon, {\k31}access {\k39}blocked, {\k18}law {\k53}enforcement
+Dialogue: 0,0:05:32.35,0:05:34.02,Cap,,0,0,0,,{\k44}involved, {\k9}a {\k79}material-incident {\k35}filing.
+Dialogue: 0,0:05:34.02,0:05:35.77,Cap,,0,0,0,,{\k31}Denied {\k13}by {\k31}Google {\k13}in {\k39}writing: {\k48}tampering,
+Dialogue: 0,0:05:35.77,0:05:37.53,Cap,,0,0,0,,{\k35}insider {\k57}involvement, {\k44}customer, {\k26}user, {\k13}or
+Dialogue: 0,0:05:37.53,0:05:39.32,Cap,,0,0,0,,{\k39}training {\k22}data {\k35}access, {\k31}access {\k13}to {\k26}other {\k13}or
+Dialogue: 0,0:05:39.32,0:05:41.12,Cap,,0,0,0,,{\k48}unreleased {\k35}models. {\k26}Open, {\k26}until {\k9}a {\k35}primary
+Dialogue: 0,0:05:41.12,0:05:43.01,Cap,,0,0,0,,{\k31}source {\k31}closes {\k18}it: {\k35}whether {\k18}the {\k35}weights {\k22}were
+Dialogue: 0,0:05:43.01,0:05:44.98,Cap,,0,0,0,,{\k31}taken, {\k18}how {\k22}much {\k22}code {\k18}and {\k26}which {\k44}versions, {\k18}and
+Dialogue: 0,0:05:44.98,0:05:46.82,Cap,,0,0,0,,{\k18}who {\k18}did {\k26}this. {\k13}If {\k35}Google, {\k44}Alphabet, {\k13}or {\k18}law
+Dialogue: 0,0:05:46.82,0:05:48.75,Cap,,0,0,0,,{\k53}enforcement {\k35}answers {\k18}any {\k13}of {\k31}those, {\k22}that {\k13}is {\k9}a
+Dialogue: 0,0:05:48.75,0:05:50.55,Cap,,0,0,0,,{\k39}material {\k35}update, {\k18}and {\k13}we {\k22}will {\k13}be {\k22}back {\k18}the
+Dialogue: 0,0:05:50.55,0:05:51.42,Cap,,0,0,0,,{\k22}same {\k22}hour {\k13}it {\k31}lands.
+Dialogue: 0,0:05:51.92,0:05:53.64,Cap,,0,0,0,,{\k12}If {\k20}this {\k12}is {\k16}the {\k20}kind {\k12}of {\k35}breaking {\k12}AI {\k20}news {\k16}you
+Dialogue: 0,0:05:53.64,0:05:55.17,Cap,,0,0,0,,{\k20}want {\k8}— {\k16}one {\k27}story, {\k39}documents {\k12}on {\k31}screen,
+Dialogue: 0,0:05:55.17,0:05:56.58,Cap,,0,0,0,,{\k27}claims {\k27}tested {\k31}instead {\k12}of {\k35}repeated {\k8}—
+Dialogue: 0,0:05:56.58,0:05:57.95,Cap,,0,0,0,,{\k20}like {\k20}this {\k35}episode, {\k39}subscribe {\k12}to {\k12}AI
+Dialogue: 0,0:05:57.95,0:05:59.71,Cap,,0,0,0,,{\k47}Automation, {\k16}and {\k23}share {\k12}it {\k20}with {\k16}one {\k27}person {\k16}who
+Dialogue: 0,0:05:59.71,0:06:01.00,Cap,,0,0,0,,{\k27}builds {\k12}or {\k31}invests {\k12}in {\k20}this {\k27}space.
+Dialogue: 0,0:06:01.00,0:06:02.52,Cap,,0,0,0,,{\k43}Everything {\k12}we {\k20}make {\k23}money {\k16}off {\k12}is {\k12}in {\k16}the
+Dialogue: 0,0:06:02.52,0:06:04.21,Cap,,0,0,0,,{\k27}pinned {\k31}comment {\k16}and {\k16}the {\k51}description: {\k27}Amazon
+Dialogue: 0,0:06:04.21,0:06:05.85,Cap,,0,0,0,,{\k23}Prime {\k27}first, {\k20}then {\k16}the {\k20}free {\k43}newsletter {\k16}and
+Dialogue: 0,0:06:05.85,0:06:07.45,Cap,,0,0,0,,{\k16}our {\k31}tecCORE {\k35}products {\k8}— {\k23}using {\k23}those {\k23}links
+Dialogue: 0,0:06:07.45,0:06:09.13,Cap,,0,0,0,,{\k35}supports {\k16}the {\k20}show {\k12}at {\k12}no {\k23}extra {\k20}cost {\k12}to {\k20}you.
+Dialogue: 0,0:06:09.13,0:06:10.66,Cap,,0,0,0,,{\k16}The {\k31}Circuit {\k20}Wire {\k12}is {\k20}here {\k23}every {\k20}hour {\k12}at
+Dialogue: 0,0:06:10.66,0:06:12.38,Cap,,0,0,0,,{\k27}thirty {\k23}past, {\k20}with {\k31}callers {\k12}on {\k23}every {\k35}episode,
+Dialogue: 0,0:06:12.38,0:06:13.91,Cap,,0,0,0,,{\k16}and {\k23}every {\k27}source {\k12}we {\k27}relied {\k12}on {\k23}today {\k12}is
+Dialogue: 0,0:06:13.91,0:06:15.51,Cap,,0,0,0,,{\k27}pinned {\k23}below {\k12}so {\k16}you {\k16}can {\k20}read {\k16}the {\k31}primary
+Dialogue: 0,0:06:15.51,0:06:16.92,Cap,,0,0,0,,{\k31}sources {\k39}yourself. {\k16}I'm {\k27}Victor {\k27}Locke.
+Dialogue: 0,0:06:16.92,0:06:18.09,Cap,,0,0,0,,{\k16}The {\k31}weights {\k35}question {\k12}is {\k23}open.
+Dialogue: 0,0:06:18.09,0:06:19.62,Cap,,0,0,0,,{\k12}We {\k20}will {\k16}see {\k16}you {\k12}at {\k16}the {\k20}next {\k20}half {\k23}hour.
