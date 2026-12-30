@@ -1,0 +1,30 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:40.70,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: SEC EDGAR Alphabet 8-K
+Dialogue: 0,0:00:00.00,0:00:03.14,Cap,,0,0,0,,{\k50}Second {\k71}document. {\k64}Alphabet {\k43}filed {\k14}a {\k36}Form {\k36}8-K,
+Dialogue: 0,0:00:03.14,0:00:05.77,Cap,,0,0,0,,{\k36}Item {\k43}1.05, {\k64}accepted {\k21}by {\k43}EDGAR {\k21}at {\k36}nine
+Dialogue: 0,0:00:05.77,0:00:08.55,Cap,,0,0,0,,{\k86}twenty-four {\k71}yesterday {\k57}morning {\k64}Eastern,
+Dialogue: 0,0:00:08.55,0:00:11.48,Cap,,0,0,0,,{\k50}period {\k21}of {\k50}report {\k64}December {\k107}twenty-fourth.
+Dialogue: 0,0:00:11.48,0:00:14.33,Cap,,0,0,0,,{\k36}Item {\k36}1.05 {\k21}is {\k29}the {\k64}material {\k100}cybersecurity
+Dialogue: 0,0:00:14.33,0:00:17.39,Cap,,0,0,0,,{\k64}incident {\k43}item. {\k71}Companies {\k21}do {\k29}not {\k29}use {\k21}it {\k29}for
+Dialogue: 0,0:00:17.39,0:00:20.24,Cap,,0,0,0,,{\k57}trivia. {\k36}They {\k29}use {\k21}it {\k36}when {\k21}an {\k64}incident {\k21}is
+Dialogue: 0,0:00:20.24,0:00:22.95,Cap,,0,0,0,,{\k71}material, {\k21}or {\k78}reasonably {\k50}likely {\k21}to {\k29}be.
+Dialogue: 0,0:00:22.95,0:00:25.59,Cap,,0,0,0,,{\k21}So {\k43}claim {\k36}one, {\k57}tested: {\k36}this {\k29}was {\k29}not {\k14}a
+Dialogue: 0,0:00:25.59,0:00:28.51,Cap,,0,0,0,,{\k71}blog-post {\k50}shrug. {\k50}Google {\k29}put {\k14}a {\k78}securities
+Dialogue: 0,0:00:28.51,0:00:31.51,Cap,,0,0,0,,{\k50}filing {\k50}behind {\k21}it {\k50}within {\k43}about {\k86}twenty-four
+Dialogue: 0,0:00:31.51,0:00:34.50,Cap,,0,0,0,,{\k64}minutes. {\k29}And {\k57}experts {\k36}told {\k57}Reuters {\k36}this {\k21}is
+Dialogue: 0,0:00:34.50,0:00:37.56,Cap,,0,0,0,,{\k29}the {\k43}first {\k71}disclosed {\k43}theft {\k21}of {\k21}AI {\k78}technology
+Dialogue: 0,0:00:37.56,0:00:40.20,Cap,,0,0,0,,{\k36}from {\k14}a {\k43}major {\k57}Silicon {\k50}Valley {\k64}company.
