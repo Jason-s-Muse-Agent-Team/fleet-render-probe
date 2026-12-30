@@ -13,7 +13,7 @@ Audio: -14 LUFS, TP <= -1 (two-pass loudnorm, verified).
 Video: 84 stills no-repeat, built 1920x1080, upscaled exact 3840x2160.
 """
 import base64, hashlib, json, os, re, subprocess, sys, tempfile, time
-import urllib.request
+import urllib.error, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -86,7 +86,7 @@ def parse_shorts():
         die(f"shorts parse {[n for n,_ in shorts]}/3")
     return shorts
 
-def chunk_sentences(sents, max_chars=700):
+def chunk_sentences(sents, max_chars=1500):
     """Whole-sentence chunks only; never split a sentence."""
     chunks, cur = [], ""
     for s in sents:
@@ -105,8 +105,15 @@ def start_voiceforge():
     print(f"key env names present {len(present)}/{len(KEY_ENV_NAMES)}: {present}", flush=True)
     if not present:
         die("no GEMINI_KEY_*/GEMINI_API_KEY* env present; no substitute voice")
+    lines = [f"{n}={os.environ[n]}" for n in present]
+    extra = os.environ.get("GEMINI_KEYS_ENV", "")
+    extra_names = [l.split("=", 1)[0].strip() for l in extra.splitlines()
+                   if "=" in l and l.split("=", 1)[1].strip()]
+    if extra_names:
+        print(f"GEMINI_KEYS_ENV names {len(extra_names)}: {extra_names}", flush=True)
+        lines += [l.strip() for l in extra.splitlines() if "=" in l and l.strip()]
     keys_file = WORK / "keys.env"
-    keys_file.write_text("".join(f"{n}={os.environ[n]}\n" for n in present))
+    keys_file.write_text("\n".join(lines) + "\n")
     keys_file.chmod(0o600)
     env = {**os.environ, "VF_GEMINI_KEYS_FILE": str(keys_file), "VF_PORT": "8765"}
     proc = subprocess.Popen([sys.executable, str(VF)], env=env,
@@ -132,11 +139,23 @@ def synth(text, dest):
                        "engine": "voiceforge", "format": "mp3"}).encode()
     req = urllib.request.Request("http://127.0.0.1:8765/api/tts", data=body,
                                  headers={"Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=600) as r:
-            meta = json.load(r)
-    except Exception as e:
-        die(f"VoiceForge synth failed (no substitute): {e}")
+    meta = None
+    for attempt in (1, 2):
+        try:
+            req = urllib.request.Request("http://127.0.0.1:8765/api/tts", data=body,
+                                         headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=600) as r:
+                meta = json.load(r)
+            break
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode(errors="ignore")[:300]  # statuses only, secret-safe
+            print(f"synth attempt {attempt} HTTP {e.code}: {detail}", flush=True)
+            if attempt == 1:
+                time.sleep(90)  # paced once for rate window; never hammer
+        except Exception as e:
+            die(f"VoiceForge synth failed (no substitute): {e}")
+    if meta is None:
+        die("VoiceForge synth failed after paced retry (no substitute)")
     if meta.get("generic_voice") or meta.get("edge_tts_used") or meta.get("flite_used"):
         die(f"generic/fallback voice reported: {meta.get('engine')}")
     dest.write_bytes(base64.b64decode(meta["audio_base64"]))
