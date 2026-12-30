@@ -1,0 +1,32 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:28.95,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: Google + SEC EDGAR
+Dialogue: 0,0:00:00.00,0:00:01.67,Cap,,0,0,0,,{\k18}So, {\k44}confirmed {\k13}by {\k31}Google {\k13}in {\k39}writing: {\k9}a
+Dialogue: 0,0:00:01.67,0:00:03.59,Cap,,0,0,0,,{\k44}Christmas {\k48}intrusion, {\k9}a {\k35}testing {\k57}environment,
+Dialogue: 0,0:00:03.59,0:00:05.57,Cap,,0,0,0,,{\k13}an {\k88}employee-credential {\k66}vulnerability, {\k31}copies
+Dialogue: 0,0:00:05.57,0:00:07.45,Cap,,0,0,0,,{\k13}of {\k22}code {\k22}from {\k39}versions {\k13}of {\k31}Gemini {\k9}4 {\k39}Hydrogen
+Dialogue: 0,0:00:07.45,0:00:09.38,Cap,,0,0,0,,{\k18}and {\k35}Carbon, {\k31}access {\k39}blocked, {\k18}law {\k53}enforcement
+Dialogue: 0,0:00:09.38,0:00:11.05,Cap,,0,0,0,,{\k44}involved, {\k9}a {\k79}material-incident {\k35}filing.
+Dialogue: 0,0:00:11.05,0:00:12.80,Cap,,0,0,0,,{\k31}Denied {\k13}by {\k31}Google {\k13}in {\k39}writing: {\k48}tampering,
+Dialogue: 0,0:00:12.80,0:00:14.55,Cap,,0,0,0,,{\k35}insider {\k57}involvement, {\k44}customer, {\k26}user, {\k13}or
+Dialogue: 0,0:00:14.55,0:00:16.35,Cap,,0,0,0,,{\k39}training {\k22}data {\k35}access, {\k31}access {\k13}to {\k26}other {\k13}or
+Dialogue: 0,0:00:16.35,0:00:18.15,Cap,,0,0,0,,{\k48}unreleased {\k35}models. {\k26}Open, {\k26}until {\k9}a {\k35}primary
+Dialogue: 0,0:00:18.15,0:00:20.03,Cap,,0,0,0,,{\k31}source {\k31}closes {\k18}it: {\k35}whether {\k18}the {\k35}weights {\k22}were
+Dialogue: 0,0:00:20.03,0:00:22.01,Cap,,0,0,0,,{\k31}taken, {\k18}how {\k22}much {\k22}code {\k18}and {\k26}which {\k44}versions, {\k18}and
+Dialogue: 0,0:00:22.01,0:00:23.85,Cap,,0,0,0,,{\k18}who {\k18}did {\k26}this. {\k13}If {\k35}Google, {\k44}Alphabet, {\k13}or {\k18}law
+Dialogue: 0,0:00:23.85,0:00:25.78,Cap,,0,0,0,,{\k53}enforcement {\k35}answers {\k18}any {\k13}of {\k31}those, {\k22}that {\k13}is {\k9}a
+Dialogue: 0,0:00:25.78,0:00:27.57,Cap,,0,0,0,,{\k39}material {\k35}update, {\k18}and {\k13}we {\k22}will {\k13}be {\k22}back {\k18}the
+Dialogue: 0,0:00:27.57,0:00:28.45,Cap,,0,0,0,,{\k22}same {\k22}hour {\k13}it {\k31}lands.
