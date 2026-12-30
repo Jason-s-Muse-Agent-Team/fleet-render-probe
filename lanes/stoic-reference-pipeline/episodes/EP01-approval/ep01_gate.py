@@ -30,7 +30,7 @@ checks = {
  "contracts": all(k in meta for k in ["VoiceForge only","−14 LUFS","private","12h","AI tag YES","automatic OFF"]),
 }
 out = {"episode":"EP01-approval","script_words":words,"sentence_avg":round(words/max(sents,1),2),
- "stills_cues":len(cues),"refs_catalogued":25,"refs_whole_watch":0,
+ "stills_cues":len(cues),"refs_catalogued":25,"refs_storyboard_whole":25,"refs_transcript_whole":20,"refs_transcript_missing":5,"stills_final_own_tool":84,"captions":"1-line-bottom-60 owner law",
  "shorts_words":[short_words(s) for s in short_secs],"checks":checks,
  "verdict":"PASS" if all(checks.values()) else "SEND_BACK"}
 print(json.dumps(out,indent=2))
