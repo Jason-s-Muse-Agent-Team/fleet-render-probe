@@ -1,0 +1,33 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:39.83,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: Google blog Dec 29
+Dialogue: 0,0:00:00.00,0:00:02.68,Cap,,0,0,0,,{\k31}Here {\k19}is {\k25}the {\k44}spine, {\k31}from {\k56}Google's {\k25}own {\k37}post,
+Dialogue: 0,0:00:02.68,0:00:04.74,Cap,,0,0,0,,{\k56}December {\k87}twenty-ninth, {\k31}nine {\k31}a.m.
+Dialogue: 0,0:00:04.74,0:00:07.42,Cap,,0,0,0,,{\k56}Eastern. {\k69}Intrusion, {\k56}December {\k87}twenty-fourth
+Dialogue: 0,0:00:07.42,0:00:10.22,Cap,,0,0,0,,{\k25}and {\k87}twenty-fifth. {\k12}A {\k69}standalone {\k37}cloud {\k50}testing
+Dialogue: 0,0:00:10.22,0:00:12.40,Cap,,0,0,0,,{\k75}environment {\k50}hosting {\k44}Gemini {\k50}models.
+Dialogue: 0,0:00:12.40,0:00:14.77,Cap,,0,0,0,,{\k12}A {\k87}vulnerability {\k62}involving {\k19}an {\k56}employee
+Dialogue: 0,0:00:14.77,0:00:17.14,Cap,,0,0,0,,{\k75}credential. {\k44}Copies {\k19}of {\k31}code {\k37}taken {\k31}from
+Dialogue: 0,0:00:17.14,0:00:19.82,Cap,,0,0,0,,{\k56}versions {\k19}of {\k44}Gemini {\k12}4 {\k56}Hydrogen {\k25}and {\k44}Gemini {\k12}4
+Dialogue: 0,0:00:19.82,0:00:22.50,Cap,,0,0,0,,{\k50}Carbon. {\k44}Google {\k31}says {\k19}it {\k50}blocked {\k25}the {\k50}access,
+Dialogue: 0,0:00:22.50,0:00:24.87,Cap,,0,0,0,,{\k25}and {\k25}law {\k75}enforcement {\k19}is {\k93}investigating.
+Dialogue: 0,0:00:24.87,0:00:27.30,Cap,,0,0,0,,{\k25}The {\k44}Times, {\k44}citing {\k25}the {\k62}Financial {\k44}Times,
+Dialogue: 0,0:00:27.30,0:00:29.80,Cap,,0,0,0,,{\k50}reports {\k25}the {\k25}FBI {\k19}is {\k62}involved; {\k25}the {\k44}bureau
+Dialogue: 0,0:00:29.80,0:00:31.79,Cap,,0,0,0,,{\k37}would {\k50}neither {\k50}confirm {\k25}nor {\k37}deny.
+Dialogue: 0,0:00:31.79,0:00:33.91,Cap,,0,0,0,,{\k44}Notice {\k25}the {\k44}words. {\k44}Copies {\k19}of {\k37}code.
+Dialogue: 0,0:00:33.91,0:00:35.90,Cap,,0,0,0,,{\k25}Not {\k56}weights. {\k25}Not {\k56}customer {\k37}data.
+Dialogue: 0,0:00:35.90,0:00:38.65,Cap,,0,0,0,,{\k25}Not {\k12}a {\k37}named {\k56}country, {\k25}not {\k12}a {\k37}named {\k44}group, {\k25}not
+Dialogue: 0,0:00:38.65,0:00:39.33,Cap,,0,0,0,,{\k19}an {\k50}amount.
