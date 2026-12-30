@@ -1,0 +1,24 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:12.85,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: Our analysis - Google
+Dialogue: 0,0:00:00.00,0:00:01.56,Cap,,0,0,0,,{\k26}Watch {\k17}the {\k26}verbs {\k13}in {\k17}the {\k22}next {\k35}update.
+Dialogue: 0,0:00:01.56,0:00:03.28,Cap,,0,0,0,,{\k35}Blocked {\k13}is {\k22}past {\k30}tense. {\k60}Investigating {\k13}is
+Dialogue: 0,0:00:03.28,0:00:05.14,Cap,,0,0,0,,{\k35}present {\k30}tense. {\k13}If {\k13}no {\k26}signs {\k35}becomes {\k13}we {\k22}have
+Dialogue: 0,0:00:05.14,0:00:06.61,Cap,,0,0,0,,{\k52}determined, {\k48}confidence {\k13}is {\k35}rising.
+Dialogue: 0,0:00:06.61,0:00:08.51,Cap,,0,0,0,,{\k13}If {\k39}material {\k22}gets {\k39}amended, {\k13}or {\k17}the {\k26}model {\k22}list
+Dialogue: 0,0:00:08.51,0:00:10.37,Cap,,0,0,0,,{\k30}grows, {\k26}scope {\k13}is {\k35}rising. {\k17}The {\k43}documents {\k22}will
+Dialogue: 0,0:00:10.37,0:00:12.09,Cap,,0,0,0,,{\k22}tell {\k13}us {\k17}the {\k43}direction {\k30}before {\k17}any {\k30}pundit
+Dialogue: 0,0:00:12.09,0:00:12.35,Cap,,0,0,0,,{\k26}does.
