@@ -1,1 +1,64 @@
-{"audio":{"lufs":-14,"music":"low continuous bed","sfx_between_words":false,"true_peak_max":-1,"voice":"VoiceForge only"},"canonical_source":"justjay472026/video-pipeline@5d17a1bfee8fbaa4d14df20e8386890241d609f6","captions":{"never_ahead":true,"style":"burned-in white bold ALL CAPS phrase chunks, centered ~65% height, no box","word_for_word":true},"format":{"chapters":8,"cold_hook_seconds":30,"comment_affirmation_ctas":6,"outro":"none - ends on thesis aphorism","per_principle_template":["numbered name","most-people-wrong contrast","mechanism","scenarios","quotable line","comment-affirmation CTA","practice drill","bridge"],"principles":5,"spoken_subscribe_ask":false,"target_minutes":42,"words_target":5600,"wpm":133},"gates":["canonical entry fail-closed","thumbnail-first >90 both gates before script","script >90 with cues","combined scriptwriting/sourcing team, 20 competitor refs first","NO-REPEAT","pre-render predict >90 all parts","3-judge majority full-watch final file, every part >90, exactly 90=SEND_BACK","exactly 3 standalone Shorts >90","private+12h"],"pipeline":"stoic-reference-pipeline","publish":"private+12h-checker","reference_format":"u6WeNKr-p00 (format only, original words/visuals)","shorts_per_episode":3,"thumbnail":{"gate":">90","size":"1280x720 JPG <2MB","style":"reference-style for this lane (owner: exactly like this): 3-word command white caps top band, solid red field, painted figure direct gaze + gesture"},"visuals":{"motion":"long-held stills, slow zoom/pan, fade-through-dark transitions, ~0 hard cuts","no_repeat":"sha256+perceptual dedupe all footage/stills/frames in same long; repeat/missing=SEND_BACK","style":"AI oil-painting Renaissance chiaroscuro, red/black/gold"}}
+{
+  "audio": {
+    "lufs": -14,
+    "music": "low continuous bed",
+    "sfx_between_words": false,
+    "true_peak_max": -1,
+    "voice": "VoiceForge only"
+  },
+  "canonical_source": "justjay472026/video-pipeline@5d17a1bfee8fbaa4d14df20e8386890241d609f6",
+  "captions": {
+    "lines": 1,
+    "never_ahead": true,
+    "position": "bottom",
+    "size": 60,
+    "style": "OWNER LAW: 1 line, bottom, 60, word-for-word, never ahead (lane phrase-chunk/65% SUPERSEDED 2026-12-29)",
+    "word_for_word": true
+  },
+  "format": {
+    "chapters": 8,
+    "cold_hook_seconds": 30,
+    "comment_affirmation_ctas": 6,
+    "outro": "none - ends on thesis aphorism",
+    "per_principle_template": [
+      "numbered name",
+      "most-people-wrong contrast",
+      "mechanism",
+      "scenarios",
+      "quotable line",
+      "comment-affirmation CTA",
+      "practice drill",
+      "bridge"
+    ],
+    "principles": 5,
+    "spoken_subscribe_ask": false,
+    "target_minutes": 42,
+    "words_target": 5600,
+    "wpm": 133
+  },
+  "gates": [
+    "canonical entry fail-closed",
+    "thumbnail-first >90 both gates before script",
+    "script >90 with cues",
+    "combined scriptwriting/sourcing team, 20 competitor refs first",
+    "NO-REPEAT",
+    "pre-render predict >90 all parts",
+    "3-judge majority full-watch final file, every part >90, exactly 90=SEND_BACK",
+    "exactly 3 standalone Shorts >90",
+    "private+12h"
+  ],
+  "pipeline": "stoic-reference-pipeline",
+  "publish": "private+12h-checker",
+  "reference_format": "u6WeNKr-p00 (format only, original words/visuals)",
+  "shorts_per_episode": 3,
+  "thumbnail": {
+    "gate": ">90",
+    "size": "1280x720 JPG <2MB",
+    "style": "reference-style for this lane (owner: exactly like this): 3-word command white caps top band, solid red field, painted figure direct gaze + gesture"
+  },
+  "visuals": {
+    "motion": "long-held stills, slow zoom/pan, fade-through-dark transitions, ~0 hard cuts",
+    "no_repeat": "sha256+perceptual dedupe all footage/stills/frames in same long; repeat/missing=SEND_BACK",
+    "style": "AI oil-painting Renaissance chiaroscuro, red/black/gold"
+  }
+}
