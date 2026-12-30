@@ -1,5 +1,5 @@
 # EP01 — Exactly 3 standalone Shorts (own script/sourcing/thumbnail; sentence-boundary audio; captions middle-top 110, inside safe margins; VoiceForge only, −14 LUFS; end CTA to EP01)
-Each Short: own thumbnail spec = red field, white ALL-CAPS 3-word command top band, painted philosopher direct gaze (lane lock), 1080×1920. Thumbnail files: generated on GitHub by make_stills.py --shorts (procedural placeholders = HOLD for AI-painting final, see README).
+Each Short: own thumbnail spec = red field, white ALL-CAPS 3-word command top band, painted philosopher direct gaze (lane lock), 1080×1920. Thumbnail files: generated on GitHub by make_stills.py --shorts (own-tool painted finals v2, see README/stills-fit.md; captions middle-top 110 inside safe margins).
 
 ## Short 1 — "The 5-Second Rule" · thumb: DO NOTHING FIRST
 Someone just judged you in front of other people.
