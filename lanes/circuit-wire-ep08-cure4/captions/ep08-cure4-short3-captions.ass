@@ -1,0 +1,46 @@
+[Script Info]
+Title: ep08-cure4-short3-captions
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Liberation Sans,110,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,3,8,72,72,590,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.72,Caption,,0,0,0,,Google denied
+Dialogue: 0,0:00:00.72,0:00:01.44,Caption,,0,0,0,,tampering,
+Dialogue: 0,0:00:01.44,0:00:01.86,Caption,,0,0,0,,insider
+Dialogue: 0,0:00:01.86,0:00:02.68,Caption,,0,0,0,,involvement,
+Dialogue: 0,0:00:02.68,0:00:03.09,Caption,,0,0,0,,and any
+Dialogue: 0,0:00:03.09,0:00:03.76,Caption,,0,0,0,,customer,
+Dialogue: 0,0:00:03.76,0:00:04.38,Caption,,0,0,0,,user, or
+Dialogue: 0,0:00:04.38,0:00:05.10,Caption,,0,0,0,,training data
+Dialogue: 0,0:00:05.10,0:00:06.13,Caption,,0,0,0,,access. Those
+Dialogue: 0,0:00:06.13,0:00:06.75,Caption,,0,0,0,,denials are
+Dialogue: 0,0:00:06.75,0:00:07.22,Caption,,0,0,0,,Google's
+Dialogue: 0,0:00:07.22,0:00:07.58,Caption,,0,0,0,,stated
+Dialogue: 0,0:00:07.58,0:00:08.45,Caption,,0,0,0,,position, not
+Dialogue: 0,0:00:08.45,0:00:09.18,Caption,,0,0,0,,independently
+Dialogue: 0,0:00:09.18,0:00:10.31,Caption,,0,0,0,,verified truth.
+Dialogue: 0,0:00:10.31,0:00:10.98,Caption,,0,0,0,,What changes
+Dialogue: 0,0:00:10.98,0:00:11.55,Caption,,0,0,0,,them is an
+Dialogue: 0,0:00:11.55,0:00:11.96,Caption,,0,0,0,,amended
+Dialogue: 0,0:00:11.96,0:00:12.63,Caption,,0,0,0,,filing, a
+Dialogue: 0,0:00:12.63,0:00:12.94,Caption,,0,0,0,,named
+Dialogue: 0,0:00:12.94,0:00:13.71,Caption,,0,0,0,,suspect, or
+Dialogue: 0,0:00:13.71,0:00:14.18,Caption,,0,0,0,,the code
+Dialogue: 0,0:00:14.18,0:00:15.05,Caption,,0,0,0,,surfacing.
+Dialogue: 0,0:00:15.05,0:00:15.72,Caption,,0,0,0,,We track all
+Dialogue: 0,0:00:15.72,0:00:16.39,Caption,,0,0,0,,three on The
+Dialogue: 0,0:00:16.39,0:00:17.27,Caption,,0,0,0,,Circuit Wire,
+Dialogue: 0,0:00:17.27,0:00:18.30,Caption,,0,0,0,,linked below.
+Dialogue: 0,0:00:18.30,0:00:18.97,Caption,,0,0,0,,Subscribe to
+Dialogue: 0,0:00:18.97,0:00:19.69,Caption,,0,0,0,,AI Automation
+Dialogue: 0,0:00:19.69,0:00:20.46,Caption,,0,0,0,,and share this
+Dialogue: 0,0:00:20.46,0:00:20.93,Caption,,0,0,0,,with one
+Dialogue: 0,0:00:20.93,0:00:21.70,Caption,,0,0,0,,builder.
