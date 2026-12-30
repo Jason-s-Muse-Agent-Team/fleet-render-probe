@@ -1,0 +1,45 @@
+name: agentforge-runner
+on:
+  workflow_dispatch:
+    inputs:
+      nonce:
+        description: "Proof nonce (unique)"
+        required: true
+        type: string
+      prompt:
+        description: "Brain prompt (text only)"
+        required: false
+        default: "Reply with exactly: AgentForge brain OK"
+        type: string
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        working-directory: agentforge
+        run: python3 -m unittest tests.test_runner -v
+      - name: Run proof task (CPU only, $0, brain-or-HOLD)
+        working-directory: agentforge
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NONCE: ${{ inputs.nonce }}
+          PROMPT: ${{ inputs.prompt }}
+        run: |
+          python3 runner.py --nonce "$NONCE" --prompt "$PROMPT" \
+            --out out/runner --state state/state.json
+      - name: Upload proof artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agentforge-proof-${{ inputs.nonce }}
+          path: |
+            agentforge/out/runner
+            agentforge/state/state.json
+          if-no-files-found: error
