@@ -1,0 +1,49 @@
+name: circuit-wire-ep08-voice
+# THE CIRCUIT WIRE ep08 cure voicing on GitHub (Mitchell Hashimoto seat, 2026-12-30).
+# VoiceForge only (Gemini 3.8 inside), existing repo secrets, names only.
+on:
+  workflow_dispatch: {}
+permissions: {contents: read}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+      GEMINI_API_KEY_6: ${{ secrets.GEMINI_KEY_6 }}
+      GEMINI_API_KEY_7: ${{ secrets.GEMINI_KEY_7 }}
+      GEMINI_KEY_1: ${{ secrets.GEMINI_KEY_1 }}
+      GEMINI_KEY_2: ${{ secrets.GEMINI_KEY_2 }}
+      GEMINI_KEY_3: ${{ secrets.GEMINI_KEY_3 }}
+      GEMINI_KEY_4: ${{ secrets.GEMINI_KEY_4 }}
+      GEMINI_KEY_5: ${{ secrets.GEMINI_KEY_5 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Voice 18/18 via VoiceForge (secrets -> keys.env, values never logged)
+        run: |
+          mkdir -p "$RUNNER_TEMP/vfkeys"
+          python3 - <<'PY'
+          import os, pathlib
+          names = ["GEMINI_API_KEY"] + [f"GEMINI_API_KEY_{i}" for i in range(2,8)] + [f"GEMINI_KEY_{i}" for i in range(1,6)]
+          lines = [f"{n}={os.environ[n]}" for n in names if os.environ.get(n)]
+          p = pathlib.Path(os.environ["RUNNER_TEMP"])/"vfkeys"/"keys.env"
+          p.write_text("\n".join(lines)+"\n"); p.chmod(0o600)
+          print("keys provisioned (names only):", [l.split("=")[0] for l in lines])
+          PY
+          export VF_GEMINI_KEYS_FILE="$RUNNER_TEMP/vfkeys/keys.env"
+          python3 -u intake/circuit-wire/ep08-cure-20261230/run_voice.py </dev/null
+      - name: Upload voiced segments + master + shorts + timing
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: circuit-wire-ep08-voice
+          path: ep08-voice-out/
+          if-no-files-found: warn
