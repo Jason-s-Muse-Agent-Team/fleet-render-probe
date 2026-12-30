@@ -64,7 +64,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: "stoic-reference: gate mode holds render, no fake PASS"
         if: github.event.inputs.mode != 'full'
-        run: echo "GATE MODE: render held. SEND_BACK stands for publish until mode=full renders."
+        run: echo 'GATE MODE render held, SEND_BACK stands for publish until mode=full renders.'
       - uses: actions/setup-python@v5
         if: github.event.inputs.mode == 'full'
         with: { python-version: "3.12" }
