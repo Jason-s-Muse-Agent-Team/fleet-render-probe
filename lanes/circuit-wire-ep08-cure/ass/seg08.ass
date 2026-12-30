@@ -1,0 +1,38 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:36.60,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: Google blog Dec 29
+Dialogue: 0,0:00:00.00,0:00:01.84,Cap,,0,0,0,,{\k17}The {\k38}customer {\k17}and {\k38}training {\k21}data {\k34}denial, {\k17}and
+Dialogue: 0,0:00:01.84,0:00:03.76,Cap,,0,0,0,,{\k13}it {\k13}is {\k17}not {\k30}close. {\k13}If {\k21}user {\k21}data {\k17}had {\k26}gone, {\k21}this
+Dialogue: 0,0:00:03.76,0:00:05.60,Cap,,0,0,0,,{\k26}stops {\k26}being {\k13}an {\k94}intellectual-property {\k26}story
+Dialogue: 0,0:00:05.60,0:00:07.35,Cap,,0,0,0,,{\k17}and {\k34}becomes {\k9}a {\k26}trust {\k17}and {\k47}regulatory {\k26}story
+Dialogue: 0,0:00:07.35,0:00:09.18,Cap,,0,0,0,,{\k47}overnight. {\k30}Google {\k30}saying {\k13}no {\k26}signs {\k13}of {\k26}that,
+Dialogue: 0,0:00:09.18,0:00:10.85,Cap,,0,0,0,,{\k13}in {\k38}writing, {\k30}beside {\k9}a {\k77}material-incident
+Dialogue: 0,0:00:10.85,0:00:12.60,Cap,,0,0,0,,{\k34}filing, {\k13}is {\k9}a {\k43}statement {\k21}they {\k21}will {\k21}have {\k13}to
+Dialogue: 0,0:00:12.60,0:00:13.84,Cap,,0,0,0,,{\k21}live {\k26}with. {\k17}The {\k17}gap {\k13}is {\k30}scope.
+Dialogue: 0,0:00:13.84,0:00:15.29,Cap,,0,0,0,,{\k38}Versions {\k13}of {\k38}Hydrogen {\k17}and {\k30}Carbon {\k9}—
+Dialogue: 0,0:00:15.29,0:00:16.66,Cap,,0,0,0,,{\k26}which {\k43}versions? {\k38}Current, {\k30}older,
+Dialogue: 0,0:00:16.66,0:00:18.50,Cap,,0,0,0,,{\k60}experimental? {\k17}How {\k21}much {\k26}code, {\k17}how {\k43}complete?
+Dialogue: 0,0:00:18.50,0:00:20.25,Cap,,0,0,0,,{\k43}MacRumors {\k26}notes {\k38}Hydrogen {\k13}is {\k17}the {\k38}smaller,
+Dialogue: 0,0:00:20.25,0:00:22.17,Cap,,0,0,0,,{\k34}cheaper {\k30}model, {\k26}while {\k30}Carbon {\k13}is {\k38}Google's {\k21}most
+Dialogue: 0,0:00:22.17,0:00:23.71,Cap,,0,0,0,,{\k43}advanced, {\k21}with {\k30}strong {\k60}cybersecurity
+Dialogue: 0,0:00:23.71,0:00:25.33,Cap,,0,0,0,,{\k60}capabilities. {\k13}So {\k17}the {\k51}competitive {\k21}harm
+Dialogue: 0,0:00:25.33,0:00:27.17,Cap,,0,0,0,,{\k34}depends {\k38}entirely {\k13}on {\k34}answers {\k30}Google {\k17}has {\k17}not
+Dialogue: 0,0:00:27.17,0:00:29.01,Cap,,0,0,0,,{\k30}given. {\k9}A {\k38}fragment {\k13}of {\k47}evaluation {\k21}code {\k13}is {\k13}an
+Dialogue: 0,0:00:29.01,0:00:30.89,Cap,,0,0,0,,{\k64}embarrassment. {\k9}A {\k43}complete, {\k34}current {\k38}codebase
+Dialogue: 0,0:00:30.89,0:00:32.04,Cap,,0,0,0,,{\k13}is {\k9}a {\k38}shortcut {\k17}for {\k9}a {\k30}rival.
+Dialogue: 0,0:00:32.04,0:00:33.83,Cap,,0,0,0,,{\k13}As {\k9}a {\k51}shareholder {\k9}I {\k21}want {\k17}the {\k26}small {\k34}version
+Dialogue: 0,0:00:33.83,0:00:35.59,Cap,,0,0,0,,{\k26}true, {\k26}which {\k13}is {\k17}why {\k9}I {\k30}should {\k17}not {\k26}trust {\k13}my
+Dialogue: 0,0:00:35.59,0:00:36.10,Cap,,0,0,0,,{\k26}first {\k26}read.
