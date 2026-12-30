@@ -1,0 +1,29 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:28.78,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: Google blog Dec 29
+Dialogue: 0,0:00:00.00,0:00:01.70,Cap,,0,0,0,,{\k47}Welcome {\k18}to {\k23}The {\k47}Circuit {\k35}Wire.
+Dialogue: 0,0:00:01.70,0:00:03.99,Cap,,0,0,0,,{\k23}I'm {\k41}Victor {\k41}Locke. {\k18}On {\k59}Christmas {\k23}Eve {\k23}and
+Dialogue: 0,0:00:03.99,0:00:06.57,Cap,,0,0,0,,{\k59}Christmas {\k29}Day, {\k53}somebody {\k23}got {\k41}inside {\k12}a {\k41}Google
+Dialogue: 0,0:00:06.57,0:00:08.92,Cap,,0,0,0,,{\k47}testing {\k70}environment {\k23}and {\k41}walked {\k23}out {\k29}with
+Dialogue: 0,0:00:08.92,0:00:11.32,Cap,,0,0,0,,{\k41}copies {\k18}of {\k29}code {\k29}from {\k23}two {\k41}Gemini {\k12}4 {\k47}models.
+Dialogue: 0,0:00:11.32,0:00:13.79,Cap,,0,0,0,,{\k41}Google {\k29}told {\k23}the {\k41}public {\k59}yesterday {\k53}morning.
+Dialogue: 0,0:00:13.79,0:00:16.08,Cap,,0,0,0,,{\k53}Alphabet {\k29}told {\k23}the {\k23}SEC {\k18}it {\k23}was {\k59}material.
+Dialogue: 0,0:00:16.08,0:00:18.25,Cap,,0,0,0,,{\k23}And {\k23}the {\k23}one {\k53}question {\k59}everybody {\k35}wants
+Dialogue: 0,0:00:18.25,0:00:20.71,Cap,,0,0,0,,{\k53}answered {\k12}— {\k23}did {\k23}the {\k35}model {\k47}weights {\k18}go {\k23}too {\k12}—
+Dialogue: 0,0:00:20.71,0:00:22.71,Cap,,0,0,0,,{\k41}Google {\k23}has {\k23}not {\k59}answered. {\k23}Not {\k29}yes.
+Dialogue: 0,0:00:22.71,0:00:25.11,Cap,,0,0,0,,{\k23}Not {\k23}no. {\k53}Silence. {\k18}We {\k53}separate {\k29}what {\k41}Google
+Dialogue: 0,0:00:25.11,0:00:27.58,Cap,,0,0,0,,{\k53}claimed, {\k18}in {\k53}writing, {\k29}from {\k29}what {\k41}nobody {\k23}has
+Dialogue: 0,0:00:27.58,0:00:28.28,Cap,,0,0,0,,{\k41}tested {\k29}yet.
