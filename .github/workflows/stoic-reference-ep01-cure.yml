@@ -60,6 +60,7 @@ jobs:
       GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
       GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
       GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+      GEMINI_KEYS_ENV: ${{ secrets.GEMINI_KEYS_ENV }}
     steps:
       - uses: actions/checkout@v4
       - name: "stoic-reference: gate mode holds render, no fake PASS"
