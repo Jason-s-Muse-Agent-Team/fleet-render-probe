@@ -33,7 +33,7 @@ in the same long (`no_repeat_gate.py`); repeat or missing hash/file = SEND_BACK;
 - Thumbnail >90 both gates, thumbnail-first before script. This lane's locked style (owner: exactly
   like reference): 3-word command, white bold ALL CAPS top band, solid red field, painted figure
   direct gaze + gesture, 1280×720 JPG <2 MB. (GTA/owner-avatar lock does not apply to this lane.)
-- Captions burned-in phrase chunks (white bold ALL CAPS, centered ~65% height, no box) AND
+- Captions OWNER LAW (2026-12-29, supersedes lane phrase-chunk/65%): 1 line, bottom, 60,
   word-for-word, never ahead of speech.
 - Combined scriptwriting/sourcing team; 20 #1 competitor refs whole first; FIT>90/cue, no FIT=rewrite.
 - Pre-render predict >90 all parts; 3-judge majority full-watch FINAL file, every part >90 separately,
