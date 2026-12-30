@@ -1,0 +1,32 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:26.37,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: Google blog Dec 29
+Dialogue: 0,0:00:00.00,0:00:01.98,Cap,,0,0,0,,{\k18}Now {\k18}the {\k40}denials, {\k35}because {\k88}claim-versus-tested
+Dialogue: 0,0:00:01.98,0:00:03.75,Cap,,0,0,0,,{\k22}cuts {\k22}both {\k26}ways. {\k31}Google {\k22}said {\k13}no {\k26}signs {\k13}of
+Dialogue: 0,0:00:03.75,0:00:05.55,Cap,,0,0,0,,{\k26}model {\k48}tampering. {\k13}No {\k35}insider {\k57}involvement.
+Dialogue: 0,0:00:05.55,0:00:07.54,Cap,,0,0,0,,{\k13}No {\k57}unauthorized {\k31}access {\k13}to {\k44}customer, {\k26}user, {\k13}or
+Dialogue: 0,0:00:07.54,0:00:09.21,Cap,,0,0,0,,{\k40}training {\k26}data. {\k13}No {\k48}indication {\k26}other {\k13}or
+Dialogue: 0,0:00:09.21,0:00:10.67,Cap,,0,0,0,,{\k48}unreleased {\k31}models {\k22}were {\k44}accessed.
+Dialogue: 0,0:00:10.67,0:00:11.95,Cap,,0,0,0,,{\k40}Products {\k44}operating {\k44}normally.
+Dialogue: 0,0:00:11.95,0:00:13.80,Cap,,0,0,0,,{\k35}Strong, {\k40}specific {\k40}denials, {\k18}and {\k22}they {\k31}narrow
+Dialogue: 0,0:00:13.80,0:00:15.25,Cap,,0,0,0,,{\k18}the {\k26}blast {\k31}radius {\k9}— {\k13}if {\k22}they {\k26}hold.
+Dialogue: 0,0:00:15.25,0:00:16.97,Cap,,0,0,0,,{\k22}What {\k26}would {\k31}change {\k26}them? {\k9}A {\k26}later {\k31}filing
+Dialogue: 0,0:00:16.97,0:00:18.65,Cap,,0,0,0,,{\k40}amending {\k18}the {\k31}scope. {\k9}A {\k71}law-enforcement
+Dialogue: 0,0:00:18.65,0:00:19.88,Cap,,0,0,0,,{\k44}statement {\k31}naming {\k9}a {\k40}suspect.
+Dialogue: 0,0:00:19.88,0:00:21.47,Cap,,0,0,0,,{\k18}The {\k22}code {\k31}itself {\k44}appearing {\k44}somewhere
+Dialogue: 0,0:00:21.47,0:00:23.23,Cap,,0,0,0,,{\k53}verifiable. {\k26}Until {\k26}then, {\k18}the {\k35}denials {\k18}are
+Dialogue: 0,0:00:23.23,0:00:25.17,Cap,,0,0,0,,{\k40}Google's {\k31}stated {\k44}position, {\k18}not {\k62}independently
+Dialogue: 0,0:00:25.17,0:00:25.87,Cap,,0,0,0,,{\k40}verified {\k31}truth.
