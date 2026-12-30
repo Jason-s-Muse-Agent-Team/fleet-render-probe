@@ -1,0 +1,35 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,110,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,8,60,60,420,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.72,Cap,,0,0,0,,{\k30}Google {\k43}confirmed
+Dialogue: 0,0:00:00.72,0:00:01.53,Cap,,0,0,0,,{\k21}code {\k21}from {\k30}Gemini {\k9}4
+Dialogue: 0,0:00:01.53,0:00:02.38,Cap,,0,0,0,,{\k38}Hydrogen {\k17}and {\k30}Carbon
+Dialogue: 0,0:00:02.38,0:00:03.06,Cap,,0,0,0,,{\k17}was {\k30}copied {\k21}over
+Dialogue: 0,0:00:03.06,0:00:03.87,Cap,,0,0,0,,{\k47}Christmas. {\k34}Neither
+Dialogue: 0,0:00:03.87,0:00:04.64,Cap,,0,0,0,,{\k38}Google's {\k21}post {\k17}nor
+Dialogue: 0,0:00:04.64,0:00:05.28,Cap,,0,0,0,,{\k47}Alphabet's {\k17}SEC
+Dialogue: 0,0:00:05.28,0:00:06.17,Cap,,0,0,0,,{\k30}filing {\k21}says {\k17}the {\k21}word
+Dialogue: 0,0:00:06.17,0:00:07.02,Cap,,0,0,0,,{\k38}weights. {\k17}Not {\k30}taken.
+Dialogue: 0,0:00:07.02,0:00:07.70,Cap,,0,0,0,,{\k17}Not {\k26}safe. {\k26}Open.
+Dialogue: 0,0:00:07.70,0:00:08.42,Cap,,0,0,0,,{\k21}That {\k17}one {\k34}missing
+Dialogue: 0,0:00:08.42,0:00:09.19,Cap,,0,0,0,,{\k21}word {\k13}is {\k17}the {\k26}whole
+Dialogue: 0,0:00:09.19,0:00:09.70,Cap,,0,0,0,,{\k30}story. {\k21}Full
+Dialogue: 0,0:00:09.70,0:00:10.42,Cap,,0,0,0,,{\k43}breakdown {\k13}on {\k17}The
+Dialogue: 0,0:00:10.42,0:00:11.32,Cap,,0,0,0,,{\k34}Circuit {\k21}Wire {\k34}episode
+Dialogue: 0,0:00:11.32,0:00:12.21,Cap,,0,0,0,,{\k30}eight, {\k30}linked {\k30}below.
+Dialogue: 0,0:00:12.21,0:00:12.89,Cap,,0,0,0,,{\k43}Subscribe {\k13}to {\k13}AI
+Dialogue: 0,0:00:12.89,0:00:13.70,Cap,,0,0,0,,{\k47}Automation {\k17}for {\k17}the
+Dialogue: 0,0:00:13.70,0:00:14.51,Cap,,0,0,0,,{\k30}update {\k17}the {\k21}hour {\k13}it
+Dialogue: 0,0:00:14.51,0:00:14.81,Cap,,0,0,0,,{\k30}lands.
