@@ -1,0 +1,22 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:10.19,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: Our analysis
+Dialogue: 0,0:00:00.00,0:00:02.07,Cap,,0,0,0,,{\k18}And {\k28}watch {\k23}what {\k55}competitors {\k18}do, {\k18}not {\k23}what {\k23}they
+Dialogue: 0,0:00:02.07,0:00:03.95,Cap,,0,0,0,,{\k23}say. {\k14}If {\k9}a {\k28}rival {\k41}suddenly {\k28}ships {\k46}something
+Dialogue: 0,0:00:03.95,0:00:06.01,Cap,,0,0,0,,{\k23}that {\k28}looks {\k23}like {\k9}a {\k46}shortcut, {\k23}that {\k14}is {\k9}a {\k32}signal
+Dialogue: 0,0:00:06.01,0:00:07.25,Cap,,0,0,0,,{\k14}to {\k60}investigate, {\k18}not {\k32}proof.
+Dialogue: 0,0:00:07.25,0:00:09.09,Cap,,0,0,0,,{\k23}This {\k41}industry {\k41}convicts {\k32}people {\k14}on {\k32}vibes.
+Dialogue: 0,0:00:09.09,0:00:09.69,Cap,,0,0,0,,{\k32}Refuse {\k28}that.
