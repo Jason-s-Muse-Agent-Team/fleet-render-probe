@@ -1,0 +1,32 @@
+[Script Info]
+Title: ep08-cure2-short1-captions
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial,110,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,3,8,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.23,Caption,,0,0,0,,Google confirmed code
+Dialogue: 0,0:00:01.23,0:00:02.51,Caption,,0,0,0,,from Gemini 4 Hydrogen
+Dialogue: 0,0:00:02.51,0:00:03.74,Caption,,0,0,0,,and Carbon was copied
+Dialogue: 0,0:00:03.74,0:00:04.97,Caption,,0,0,0,,over Christmas.
+Dialogue: 0,0:00:04.97,0:00:06.20,Caption,,0,0,0,,Neither Google's post
+Dialogue: 0,0:00:06.20,0:00:07.26,Caption,,0,0,0,,nor Alphabet's SEC
+Dialogue: 0,0:00:07.26,0:00:08.43,Caption,,0,0,0,,filing says the word
+Dialogue: 0,0:00:08.43,0:00:10.21,Caption,,0,0,0,,weights. Not taken.
+Dialogue: 0,0:00:10.21,0:00:11.78,Caption,,0,0,0,,Not safe. Open.
+Dialogue: 0,0:00:11.78,0:00:13.17,Caption,,0,0,0,,That one missing word is
+Dialogue: 0,0:00:13.17,0:00:14.46,Caption,,0,0,0,,the whole story.
+Dialogue: 0,0:00:14.46,0:00:15.69,Caption,,0,0,0,,Full breakdown on The
+Dialogue: 0,0:00:15.69,0:00:16.86,Caption,,0,0,0,,Circuit Wire episode
+Dialogue: 0,0:00:16.86,0:00:18.53,Caption,,0,0,0,,eight, linked below.
+Dialogue: 0,0:00:18.53,0:00:19.43,Caption,,0,0,0,,Subscribe to AI
+Dialogue: 0,0:00:19.43,0:00:20.49,Caption,,0,0,0,,Automation for the
+Dialogue: 0,0:00:20.49,0:00:21.55,Caption,,0,0,0,,update the hour it
+Dialogue: 0,0:00:21.55,0:00:22.27,Caption,,0,0,0,,lands.

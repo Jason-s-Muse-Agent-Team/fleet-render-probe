@@ -1,0 +1,72 @@
+[
+ {
+  "img": "b01-c01-headline.jpg",
+  "start": 0.0,
+  "end": 28.782
+ },
+ {
+  "img": "b02-p01-spine.jpg",
+  "start": 28.782,
+  "end": 68.614
+ },
+ {
+  "img": "b03-c03-8k.jpg",
+  "start": 68.614,
+  "end": 109.316
+ },
+ {
+  "img": "b04-p02-boundaries.jpg",
+  "start": 109.316,
+  "end": 159.79
+ },
+ {
+  "img": "b05-p05-weights-search.jpg",
+  "start": 159.79,
+  "end": 168.562
+ },
+ {
+  "img": "b06-p06-code-vs-weights.jpg",
+  "start": 168.562,
+  "end": 208.324
+ },
+ {
+  "img": "b07-c04-denials.jpg",
+  "start": 208.324,
+  "end": 245.966
+ },
+ {
+  "img": "b08-p07-hydrogen-carbon.jpg",
+  "start": 245.966,
+  "end": 254.468
+ },
+ {
+  "img": "b09-c05-saif.jpg",
+  "start": 254.468,
+  "end": 301.51
+ },
+ {
+  "img": "b10-apple-siri.jpg",
+  "start": 301.51,
+  "end": 354.682
+ },
+ {
+  "img": "b11-watch-verbs.jpg",
+  "start": 354.682,
+  "end": 374.114
+ },
+ {
+  "img": "b12-watch-competitors.jpg",
+  "start": 374.114,
+  "end": 387.166
+ },
+ {
+  "img": "b13-p08-summary.jpg",
+  "start": 387.166,
+  "end": 429.878
+ },
+ {
+  "img": "b14-cta.jpg",
+  "start": 429.878,
+  "end": 469.445
+ }
+]

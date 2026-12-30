@@ -1,0 +1,31 @@
+[Script Info]
+Title: ep08-cure2-short2-captions
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial,110,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,3,8,80,80,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.13,Caption,,0,0,0,,Alphabet filed this
+Dialogue: 0,0:00:01.13,0:00:02.50,Caption,,0,0,0,,under Item 1.05, the
+Dialogue: 0,0:00:02.50,0:00:03.80,Caption,,0,0,0,,material cybersecurity
+Dialogue: 0,0:00:03.80,0:00:05.16,Caption,,0,0,0,,incident item, about
+Dialogue: 0,0:00:05.16,0:00:06.30,Caption,,0,0,0,,twenty-four minutes
+Dialogue: 0,0:00:06.30,0:00:07.83,Caption,,0,0,0,,after Google's post.
+Dialogue: 0,0:00:07.83,0:00:09.02,Caption,,0,0,0,,Companies do not use
+Dialogue: 0,0:00:09.02,0:00:10.61,Caption,,0,0,0,,that item for trivia.
+Dialogue: 0,0:00:10.61,0:00:11.97,Caption,,0,0,0,,Experts told Reuters it
+Dialogue: 0,0:00:11.97,0:00:13.28,Caption,,0,0,0,,is the first disclosed
+Dialogue: 0,0:00:13.28,0:00:14.53,Caption,,0,0,0,,AI theft from a major
+Dialogue: 0,0:00:14.53,0:00:16.23,Caption,,0,0,0,,Silicon Valley company.
+Dialogue: 0,0:00:16.23,0:00:17.59,Caption,,0,0,0,,Documents on screen,
+Dialogue: 0,0:00:17.59,0:00:19.07,Caption,,0,0,0,,claims tested, episode
+Dialogue: 0,0:00:19.07,0:00:20.54,Caption,,0,0,0,,eight linked below.
+Dialogue: 0,0:00:20.54,0:00:21.45,Caption,,0,0,0,,Subscribe to AI
+Dialogue: 0,0:00:21.45,0:00:22.47,Caption,,0,0,0,,Automation.

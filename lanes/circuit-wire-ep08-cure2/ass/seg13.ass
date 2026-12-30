@@ -1,0 +1,32 @@
+[Script Info]
+Title: ep08 cure2 seg
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,DejaVu Sans,120,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,0,2,192,192,230,1
+Style: Ticker,DejaVu Sans,56,&H0000E5FF,&H0000E5FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.50,Caption,,0,0,0,,If this is the kind of breaking AI news you want
+Dialogue: 0,0:00:02.50,0:00:05.37,Caption,,0,0,0,,— one story, documents on screen, claims tested
+Dialogue: 0,0:00:05.37,0:00:07.72,Caption,,0,0,0,,instead of repeated — like this episode,
+Dialogue: 0,0:00:07.72,0:00:10.22,Caption,,0,0,0,,subscribe to AI Automation, and share it with
+Dialogue: 0,0:00:10.22,0:00:12.98,Caption,,0,0,0,,one person who builds or invests in this space.
+Dialogue: 0,0:00:12.98,0:00:15.33,Caption,,0,0,0,,Everything we make money off is in the pinned
+Dialogue: 0,0:00:15.33,0:00:18.15,Caption,,0,0,0,,comment and the description: Amazon Prime first,
+Dialogue: 0,0:00:18.15,0:00:20.24,Caption,,0,0,0,,then the free newsletter and our tecCORE
+Dialogue: 0,0:00:20.24,0:00:22.75,Caption,,0,0,0,,products — using those links supports the show
+Dialogue: 0,0:00:22.75,0:00:25.35,Caption,,0,0,0,,at no extra cost to you. The Circuit Wire is
+Dialogue: 0,0:00:25.35,0:00:27.96,Caption,,0,0,0,,here every hour at thirty past, with callers on
+Dialogue: 0,0:00:27.96,0:00:30.41,Caption,,0,0,0,,every episode, and every source we relied on
+Dialogue: 0,0:00:30.41,0:00:32.56,Caption,,0,0,0,,today is pinned below so you can read the
+Dialogue: 0,0:00:32.56,0:00:35.42,Caption,,0,0,0,,primary sources yourself. I'm Victor Locke.
+Dialogue: 0,0:00:35.42,0:00:37.26,Caption,,0,0,0,,The weights question is open.
+Dialogue: 0,0:00:37.26,0:00:39.56,Caption,,0,0,0,,We will see you at the next half hour.
+Dialogue: 1,0:00:00.00,0:00:39.57,Ticker,,0,0,0,,{\move(3840,32,-2945,32)}Like - subscribe to AI Automation - pinned primaries below - THE CIRCUIT WIRE every hour at :30
