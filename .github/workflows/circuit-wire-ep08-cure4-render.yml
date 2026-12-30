@@ -1,0 +1,20 @@
+name: circuit-wire-ep08-cure4-render
+on: workflow_dispatch
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ep08-cure4-render
+      - name: Install ffmpeg + Liberation fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation
+      - name: Render cure4 main + shorts
+        run: python3 lanes/circuit-wire-ep08-cure4/render.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ep08-cure4-render
+          path: lanes/circuit-wire-ep08-cure4/out/
+          retention-days: 3
