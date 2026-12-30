@@ -1,0 +1,205 @@
+[Script Info]
+Title: ep08-cure3-main-captions
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Liberation Sans,120,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,8,3,2,230,230,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.78,Caption,,0,0,0,,Welcome to The Circuit Wire.
+Dialogue: 0,0:00:01.78,0:00:04.08,Caption,,0,0,0,,I'm Victor Locke. On Christmas Eve and
+Dialogue: 0,0:00:04.08,0:00:06.47,Caption,,0,0,0,,Christmas Day, somebody got inside a Google
+Dialogue: 0,0:00:06.47,0:00:08.51,Caption,,0,0,0,,testing environment and walked out with
+Dialogue: 0,0:00:08.51,0:00:10.91,Caption,,0,0,0,,copies of code from two Gemini 4 models.
+Dialogue: 0,0:00:10.91,0:00:13.35,Caption,,0,0,0,,Google told the public yesterday morning.
+Dialogue: 0,0:00:13.35,0:00:15.64,Caption,,0,0,0,,Alphabet told the SEC it was material.
+Dialogue: 0,0:00:15.64,0:00:17.53,Caption,,0,0,0,,And the one question everybody wants
+Dialogue: 0,0:00:17.53,0:00:19.87,Caption,,0,0,0,,answered — did the model weights go too —
+Dialogue: 0,0:00:19.87,0:00:21.45,Caption,,0,0,0,,Google has not answered.
+Dialogue: 0,0:00:21.45,0:00:24.56,Caption,,0,0,0,,Not yes. Not no. Silence. We separate what
+Dialogue: 0,0:00:24.56,0:00:27.16,Caption,,0,0,0,,Google claimed, in writing, from what nobody
+Dialogue: 0,0:00:27.16,0:00:28.28,Caption,,0,0,0,,has tested yet.
+Dialogue: 0,0:00:28.78,0:00:31.39,Caption,,0,0,0,,Here is the spine, from Google's own post,
+Dialogue: 0,0:00:31.39,0:00:33.63,Caption,,0,0,0,,December twenty-ninth, nine a.m.
+Dialogue: 0,0:00:33.63,0:00:36.39,Caption,,0,0,0,,Eastern. Intrusion, December twenty-fourth
+Dialogue: 0,0:00:36.39,0:00:39.11,Caption,,0,0,0,,and twenty-fifth. A standalone cloud testing
+Dialogue: 0,0:00:39.11,0:00:41.29,Caption,,0,0,0,,environment hosting Gemini models.
+Dialogue: 0,0:00:41.29,0:00:43.31,Caption,,0,0,0,,A vulnerability involving an employee
+Dialogue: 0,0:00:43.31,0:00:46.13,Caption,,0,0,0,,credential. Copies of code taken from versions
+Dialogue: 0,0:00:46.13,0:00:48.69,Caption,,0,0,0,,of Gemini 4 Hydrogen and Gemini 4 Carbon.
+Dialogue: 0,0:00:48.69,0:00:51.14,Caption,,0,0,0,,Google says it blocked the access, and law
+Dialogue: 0,0:00:51.14,0:00:53.05,Caption,,0,0,0,,enforcement is investigating.
+Dialogue: 0,0:00:53.05,0:00:55.87,Caption,,0,0,0,,The Times, citing the Financial Times, reports
+Dialogue: 0,0:00:55.87,0:00:58.48,Caption,,0,0,0,,the FBI is involved; the bureau would neither
+Dialogue: 0,0:00:58.48,0:01:01.04,Caption,,0,0,0,,confirm nor deny. Notice the words.
+Dialogue: 0,0:01:01.04,0:01:03.22,Caption,,0,0,0,,Copies of code. Not weights.
+Dialogue: 0,0:01:03.22,0:01:06.04,Caption,,0,0,0,,Not customer data. Not a named country, not
+Dialogue: 0,0:01:06.04,0:01:08.11,Caption,,0,0,0,,a named group, not an amount.
+Dialogue: 0,0:01:08.61,0:01:12.00,Caption,,0,0,0,,Second document. Alphabet filed a Form 8-K,
+Dialogue: 0,0:01:12.00,0:01:14.55,Caption,,0,0,0,,Item 1.05, accepted by EDGAR at nine
+Dialogue: 0,0:01:14.55,0:01:17.23,Caption,,0,0,0,,twenty-four yesterday morning Eastern,
+Dialogue: 0,0:01:17.23,0:01:20.23,Caption,,0,0,0,,period of report December twenty-fourth.
+Dialogue: 0,0:01:20.23,0:01:22.78,Caption,,0,0,0,,Item 1.05 is the material cybersecurity
+Dialogue: 0,0:01:22.78,0:01:25.91,Caption,,0,0,0,,incident item. Companies do not use it for
+Dialogue: 0,0:01:25.91,0:01:28.84,Caption,,0,0,0,,trivia. They use it when an incident is
+Dialogue: 0,0:01:28.84,0:01:31.84,Caption,,0,0,0,,material, or reasonably likely to be.
+Dialogue: 0,0:01:31.84,0:01:35.22,Caption,,0,0,0,,So claim one, tested: this was not a blog-post
+Dialogue: 0,0:01:35.22,0:01:38.67,Caption,,0,0,0,,shrug. Google put a securities filing behind it
+Dialogue: 0,0:01:38.67,0:01:41.22,Caption,,0,0,0,,within about twenty-four minutes.
+Dialogue: 0,0:01:41.22,0:01:43.97,Caption,,0,0,0,,And experts told Reuters this is the first
+Dialogue: 0,0:01:43.97,0:01:46.90,Caption,,0,0,0,,disclosed theft of AI technology from a major
+Dialogue: 0,0:01:46.90,0:01:48.82,Caption,,0,0,0,,Silicon Valley company.
+Dialogue: 0,0:01:49.32,0:01:52.43,Caption,,0,0,0,,Caller one, Priya, you work in cloud security.
+Dialogue: 0,0:01:52.43,0:01:54.75,Caption,,0,0,0,,Standalone testing environment, employee
+Dialogue: 0,0:01:54.75,0:01:57.29,Caption,,0,0,0,,credential — what do you hear, and what do
+Dialogue: 0,0:01:57.29,0:01:58.77,Caption,,0,0,0,,you refuse to assume?
+Dialogue: 0,0:01:59.27,0:02:01.78,Caption,,0,0,0,,Two boundaries failed in sequence, Victor.
+Dialogue: 0,0:02:01.78,0:02:04.16,Caption,,0,0,0,,Standalone is supposed to mean isolated, so a
+Dialogue: 0,0:02:04.16,0:02:05.95,Caption,,0,0,0,,compromise there should not become a
+Dialogue: 0,0:02:05.95,0:02:08.12,Caption,,0,0,0,,compromise everywhere. And an employee
+Dialogue: 0,0:02:08.12,0:02:10.25,Caption,,0,0,0,,credential vulnerability means identity was
+Dialogue: 0,0:02:10.25,0:02:12.14,Caption,,0,0,0,,the door, or at least a door.
+Dialogue: 0,0:02:12.14,0:02:14.13,Caption,,0,0,0,,But I refuse to assume an insider.
+Dialogue: 0,0:02:14.13,0:02:16.45,Caption,,0,0,0,,Google said no signs of insider involvement,
+Dialogue: 0,0:02:16.45,0:02:18.53,Caption,,0,0,0,,and a stolen or abused credential is not a
+Dialogue: 0,0:02:18.53,0:02:20.95,Caption,,0,0,0,,malicious employee. I also refuse to assume
+Dialogue: 0,0:02:20.95,0:02:22.69,Caption,,0,0,0,,the attacker got everything in that
+Dialogue: 0,0:02:22.69,0:02:25.16,Caption,,0,0,0,,environment. Copies of code from versions of
+Dialogue: 0,0:02:25.16,0:02:27.19,Caption,,0,0,0,,two models tells me something left.
+Dialogue: 0,0:02:27.19,0:02:29.71,Caption,,0,0,0,,It does not tell me how much, which versions,
+Dialogue: 0,0:02:29.71,0:02:31.89,Caption,,0,0,0,,or whether it was complete enough to rebuild
+Dialogue: 0,0:02:31.89,0:02:34.74,Caption,,0,0,0,,anything. Code, configuration, and weights are
+Dialogue: 0,0:02:34.74,0:02:37.31,Caption,,0,0,0,,different assets, with different consequences,
+Dialogue: 0,0:02:37.31,0:02:39.29,Caption,,0,0,0,,and Google has confirmed only one.
+Dialogue: 0,0:02:39.79,0:02:41.93,Caption,,0,0,0,,Stay on that distinction, because this
+Dialogue: 0,0:02:41.93,0:02:44.33,Caption,,0,0,0,,episode's title asks about weights, and the
+Dialogue: 0,0:02:44.33,0:02:46.89,Caption,,0,0,0,,audience should hear why it is a question, not
+Dialogue: 0,0:02:46.89,0:02:48.06,Caption,,0,0,0,,a headline fact.
+Dialogue: 0,0:02:48.56,0:02:50.68,Caption,,0,0,0,,Because neither primary document says the
+Dialogue: 0,0:02:50.68,0:02:53.30,Caption,,0,0,0,,word weights. Not the Google post, not the
+Dialogue: 0,0:02:53.30,0:02:56.22,Caption,,0,0,0,,filing. If weights were confirmed taken, that is
+Dialogue: 0,0:02:56.22,0:02:58.49,Caption,,0,0,0,,a different category of loss: the trained
+Dialogue: 0,0:02:58.49,0:03:00.96,Caption,,0,0,0,,parameters themselves, the expensive part,
+Dialogue: 0,0:03:00.96,0:03:02.98,Caption,,0,0,0,,the part you cannot recreate by reading
+Dialogue: 0,0:03:02.98,0:03:05.70,Caption,,0,0,0,,source code. If weights were confirmed safe,
+Dialogue: 0,0:03:05.70,0:03:08.17,Caption,,0,0,0,,Google could say so and shrink this story.
+Dialogue: 0,0:03:08.17,0:03:10.39,Caption,,0,0,0,,They did neither. That could mean the
+Dialogue: 0,0:03:10.39,0:03:12.60,Caption,,0,0,0,,investigation cannot rule it out yet.
+Dialogue: 0,0:03:12.60,0:03:14.82,Caption,,0,0,0,,It could mean the answer is sensitive while
+Dialogue: 0,0:03:14.82,0:03:17.19,Caption,,0,0,0,,law enforcement works. It could mean the
+Dialogue: 0,0:03:17.19,0:03:19.46,Caption,,0,0,0,,code that left makes the question less clean
+Dialogue: 0,0:03:19.46,0:03:22.33,Caption,,0,0,0,,than yes or no. All three are possibilities.
+Dialogue: 0,0:03:22.33,0:03:24.90,Caption,,0,0,0,,None is evidence. The honest sentence is the
+Dialogue: 0,0:03:24.90,0:03:27.22,Caption,,0,0,0,,uncomfortable one: the weights question is
+Dialogue: 0,0:03:27.22,0:03:27.82,Caption,,0,0,0,,open.
+Dialogue: 0,0:03:28.32,0:03:30.94,Caption,,0,0,0,,Now the denials, because claim-versus-tested
+Dialogue: 0,0:03:30.94,0:03:33.77,Caption,,0,0,0,,cuts both ways. Google said no signs of model
+Dialogue: 0,0:03:33.77,0:03:36.33,Caption,,0,0,0,,tampering. No insider involvement.
+Dialogue: 0,0:03:36.33,0:03:39.11,Caption,,0,0,0,,No unauthorized access to customer, user, or
+Dialogue: 0,0:03:39.11,0:03:41.50,Caption,,0,0,0,,training data. No indication other or
+Dialogue: 0,0:03:41.50,0:03:43.63,Caption,,0,0,0,,unreleased models were accessed.
+Dialogue: 0,0:03:43.63,0:03:45.53,Caption,,0,0,0,,Products operating normally.
+Dialogue: 0,0:03:45.53,0:03:48.37,Caption,,0,0,0,,Strong, specific denials, and they narrow the
+Dialogue: 0,0:03:48.37,0:03:50.38,Caption,,0,0,0,,blast radius — if they hold.
+Dialogue: 0,0:03:50.38,0:03:52.01,Caption,,0,0,0,,What would change them?
+Dialogue: 0,0:03:52.01,0:03:54.25,Caption,,0,0,0,,A later filing amending the scope.
+Dialogue: 0,0:03:54.25,0:03:56.26,Caption,,0,0,0,,A law-enforcement statement naming a
+Dialogue: 0,0:03:56.26,0:03:59.04,Caption,,0,0,0,,suspect. The code itself appearing somewhere
+Dialogue: 0,0:03:59.04,0:04:02.20,Caption,,0,0,0,,verifiable. Until then, the denials are Google's
+Dialogue: 0,0:04:02.20,0:04:04.76,Caption,,0,0,0,,stated position, not independently verified
+Dialogue: 0,0:04:04.76,0:04:05.47,Caption,,0,0,0,,truth.
+Dialogue: 0,0:04:05.97,0:04:08.90,Caption,,0,0,0,,Caller two, Marcus, you build on these models
+Dialogue: 0,0:04:08.90,0:04:11.54,Caption,,0,0,0,,and hold the stock. Which denial matters
+Dialogue: 0,0:04:11.54,0:04:13.97,Caption,,0,0,0,,most, and which gap keeps you up?
+Dialogue: 0,0:04:14.47,0:04:16.85,Caption,,0,0,0,,The customer and training data denial, and it
+Dialogue: 0,0:04:16.85,0:04:19.62,Caption,,0,0,0,,is not close. If user data had gone, this stops
+Dialogue: 0,0:04:19.62,0:04:21.61,Caption,,0,0,0,,being an intellectual-property story and
+Dialogue: 0,0:04:21.61,0:04:23.41,Caption,,0,0,0,,becomes a trust and regulatory story
+Dialogue: 0,0:04:23.41,0:04:26.08,Caption,,0,0,0,,overnight. Google saying no signs of that, in
+Dialogue: 0,0:04:26.08,0:04:28.75,Caption,,0,0,0,,writing, beside a material-incident filing, is a
+Dialogue: 0,0:04:28.75,0:04:30.94,Caption,,0,0,0,,statement they will have to live with.
+Dialogue: 0,0:04:30.94,0:04:33.32,Caption,,0,0,0,,The gap is scope. Versions of Hydrogen and
+Dialogue: 0,0:04:33.32,0:04:34.92,Caption,,0,0,0,,Carbon — which versions?
+Dialogue: 0,0:04:34.92,0:04:36.96,Caption,,0,0,0,,Current, older, experimental?
+Dialogue: 0,0:04:36.96,0:04:38.81,Caption,,0,0,0,,How much code, how complete?
+Dialogue: 0,0:04:38.81,0:04:40.95,Caption,,0,0,0,,MacRumors notes Hydrogen is the smaller,
+Dialogue: 0,0:04:40.95,0:04:43.28,Caption,,0,0,0,,cheaper model, while Carbon is Google's most
+Dialogue: 0,0:04:43.28,0:04:45.17,Caption,,0,0,0,,advanced, with strong cybersecurity
+Dialogue: 0,0:04:45.17,0:04:47.70,Caption,,0,0,0,,capabilities. So the competitive harm depends
+Dialogue: 0,0:04:47.70,0:04:50.03,Caption,,0,0,0,,entirely on answers Google has not given.
+Dialogue: 0,0:04:50.03,0:04:51.78,Caption,,0,0,0,,A fragment of evaluation code is an
+Dialogue: 0,0:04:51.78,0:04:54.35,Caption,,0,0,0,,embarrassment. A complete, current codebase
+Dialogue: 0,0:04:54.35,0:04:56.88,Caption,,0,0,0,,is a shortcut for a rival. As a shareholder I
+Dialogue: 0,0:04:56.88,0:04:59.16,Caption,,0,0,0,,want the small version true, which is why I
+Dialogue: 0,0:04:59.16,0:05:01.01,Caption,,0,0,0,,should not trust my first read.
+Dialogue: 0,0:05:01.51,0:05:03.83,Caption,,0,0,0,,Google also widened the lens: broader
+Dialogue: 0,0:05:03.83,0:05:06.65,Caption,,0,0,0,,attempts to access, distill, and exfiltrate
+Dialogue: 0,0:05:06.65,0:05:09.14,Caption,,0,0,0,,frontier models, its Secure AI Framework
+Dialogue: 0,0:05:09.14,0:05:11.74,Caption,,0,0,0,,countermeasures, collective defense.
+Dialogue: 0,0:05:11.74,0:05:14.40,Caption,,0,0,0,,Tested, that framing does two things.
+Dialogue: 0,0:05:14.40,0:05:17.00,Caption,,0,0,0,,It tells the truth that model theft is now an
+Dialogue: 0,0:05:17.00,0:05:19.59,Caption,,0,0,0,,industry-wide contest. And it moves the
+Dialogue: 0,0:05:19.59,0:05:22.31,Caption,,0,0,0,,spotlight from one Christmas intrusion, with
+Dialogue: 0,0:05:22.31,0:05:24.79,Caption,,0,0,0,,one credential flaw, to a general threat
+Dialogue: 0,0:05:24.79,0:05:27.39,Caption,,0,0,0,,everyone faces. Both can be true.
+Dialogue: 0,0:05:27.39,0:05:30.11,Caption,,0,0,0,,Hold both, without letting the general frame
+Dialogue: 0,0:05:30.11,0:05:32.37,Caption,,0,0,0,,dissolve specific accountability.
+Dialogue: 0,0:05:32.37,0:05:34.46,Caption,,0,0,0,,Somebody used an employee-credential
+Dialogue: 0,0:05:34.46,0:05:37.51,Caption,,0,0,0,,vulnerability, in a testing environment, over a
+Dialogue: 0,0:05:37.51,0:05:39.94,Caption,,0,0,0,,holiday, and copied code from two named
+Dialogue: 0,0:05:39.94,0:05:42.82,Caption,,0,0,0,,frontier models. One more boundary: Apple
+Dialogue: 0,0:05:42.82,0:05:45.76,Caption,,0,0,0,,says Siri AI is unlikely to be affected, because
+Dialogue: 0,0:05:45.76,0:05:48.08,Caption,,0,0,0,,it does not use the Gemini models Google
+Dialogue: 0,0:05:48.08,0:05:50.90,Caption,,0,0,0,,offers customers. That is Apple's claim,
+Dialogue: 0,0:05:50.90,0:05:53.56,Caption,,0,0,0,,reported by MacRumors, and we label it that
+Dialogue: 0,0:05:53.56,0:05:54.18,Caption,,0,0,0,,way.
+Dialogue: 0,0:05:54.68,0:05:57.08,Caption,,0,0,0,,Watch the verbs in the next update.
+Dialogue: 0,0:05:57.08,0:06:00.17,Caption,,0,0,0,,Blocked is past tense. Investigating is present
+Dialogue: 0,0:06:00.17,0:06:02.52,Caption,,0,0,0,,tense. If no signs becomes we have
+Dialogue: 0,0:06:02.52,0:06:04.98,Caption,,0,0,0,,determined, confidence is rising.
+Dialogue: 0,0:06:04.98,0:06:07.67,Caption,,0,0,0,,If material gets amended, or the model list
+Dialogue: 0,0:06:07.67,0:06:10.93,Caption,,0,0,0,,grows, scope is rising. The documents will tell
+Dialogue: 0,0:06:10.93,0:06:13.61,Caption,,0,0,0,,us the direction before any pundit does.
+Dialogue: 0,0:06:14.11,0:06:16.58,Caption,,0,0,0,,And watch what competitors do, not what they
+Dialogue: 0,0:06:16.58,0:06:19.26,Caption,,0,0,0,,say. If a rival suddenly ships something that
+Dialogue: 0,0:06:19.26,0:06:21.62,Caption,,0,0,0,,looks like a shortcut, that is a signal to
+Dialogue: 0,0:06:21.62,0:06:24.51,Caption,,0,0,0,,investigate, not proof. This industry convicts
+Dialogue: 0,0:06:24.51,0:06:26.67,Caption,,0,0,0,,people on vibes. Refuse that.
+Dialogue: 0,0:06:27.17,0:06:29.68,Caption,,0,0,0,,So, confirmed by Google in writing: a
+Dialogue: 0,0:06:29.68,0:06:32.71,Caption,,0,0,0,,Christmas intrusion, a testing environment, an
+Dialogue: 0,0:06:32.71,0:06:35.45,Caption,,0,0,0,,employee-credential vulnerability, copies of
+Dialogue: 0,0:06:35.45,0:06:37.96,Caption,,0,0,0,,code from versions of Gemini 4 Hydrogen and
+Dialogue: 0,0:06:37.96,0:06:40.59,Caption,,0,0,0,,Carbon, access blocked, law enforcement
+Dialogue: 0,0:06:40.59,0:06:43.27,Caption,,0,0,0,,involved, a material-incident filing.
+Dialogue: 0,0:06:43.27,0:06:45.90,Caption,,0,0,0,,Denied by Google in writing: tampering,
+Dialogue: 0,0:06:45.90,0:06:48.70,Caption,,0,0,0,,insider involvement, customer, user, or
+Dialogue: 0,0:06:48.70,0:06:51.21,Caption,,0,0,0,,training data access, access to other or
+Dialogue: 0,0:06:51.21,0:06:54.07,Caption,,0,0,0,,unreleased models. Open, until a primary
+Dialogue: 0,0:06:54.07,0:06:56.70,Caption,,0,0,0,,source closes it: whether the weights were
+Dialogue: 0,0:06:56.70,0:06:59.38,Caption,,0,0,0,,taken, how much code and which versions,
+Dialogue: 0,0:06:59.38,0:07:02.69,Caption,,0,0,0,,and who did this. If Google, Alphabet, or law
+Dialogue: 0,0:07:02.69,0:07:05.38,Caption,,0,0,0,,enforcement answers any of those, that is a
+Dialogue: 0,0:07:05.38,0:07:08.18,Caption,,0,0,0,,material update, and we will be back the same
+Dialogue: 0,0:07:08.18,0:07:09.38,Caption,,0,0,0,,hour it lands.
+Dialogue: 0,0:07:09.88,0:07:12.13,Caption,,0,0,0,,If this is the kind of breaking AI news you
+Dialogue: 0,0:07:12.13,0:07:14.53,Caption,,0,0,0,,want — one story, documents on screen,
+Dialogue: 0,0:07:14.53,0:07:16.98,Caption,,0,0,0,,claims tested instead of repeated — like this
+Dialogue: 0,0:07:16.98,0:07:19.39,Caption,,0,0,0,,episode, subscribe to AI Automation, and
+Dialogue: 0,0:07:19.39,0:07:21.79,Caption,,0,0,0,,share it with one person who builds or invests
+Dialogue: 0,0:07:21.79,0:07:24.50,Caption,,0,0,0,,in this space. Everything we make money off is
+Dialogue: 0,0:07:24.50,0:07:26.85,Caption,,0,0,0,,in the pinned comment and the description:
+Dialogue: 0,0:07:26.85,0:07:29.30,Caption,,0,0,0,,Amazon Prime first, then the free newsletter
+Dialogue: 0,0:07:29.30,0:07:31.71,Caption,,0,0,0,,and our tecCORE products — using those links
+Dialogue: 0,0:07:31.71,0:07:34.21,Caption,,0,0,0,,supports the show at no extra cost to you.
+Dialogue: 0,0:07:34.21,0:07:36.56,Caption,,0,0,0,,The Circuit Wire is here every hour at thirty
+Dialogue: 0,0:07:36.56,0:07:39.27,Caption,,0,0,0,,past, with callers on every episode, and every
+Dialogue: 0,0:07:39.27,0:07:41.57,Caption,,0,0,0,,source we relied on today is pinned below so
+Dialogue: 0,0:07:41.57,0:07:44.08,Caption,,0,0,0,,you can read the primary sources yourself.
+Dialogue: 0,0:07:44.08,0:07:46.53,Caption,,0,0,0,,I'm Victor Locke. The weights question is
+Dialogue: 0,0:07:46.53,0:07:49.44,Caption,,0,0,0,,open. We will see you at the next half hour.
