@@ -23,7 +23,7 @@ jobs:
       - name: "stoic-reference: EP01 completeness gate (judge prevention gate)"
         run: python3 lanes/stoic-reference-pipeline/episodes/EP01-approval/ep01_gate.py
   ep01-stills:
-    name: "stoic-reference: ep01 stills 84+3 no-repeat"
+    name: "stoic-reference: ep01 final stills 84+3 no-repeat hamming>10"
     needs: ep01-gate
     runs-on: ubuntu-latest
     steps:
@@ -31,7 +31,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install --quiet pillow
-      - name: "stoic-reference: build 84 stills + 3 Short thumbs (placeholder label)"
+      - name: "stoic-reference: build 84 final own-tool painted stills + 3 Short thumbs + contact sheets"
         run: python3 lanes/stoic-reference-pipeline/episodes/EP01-approval/make_stills.py
       - name: "stoic-reference: NO-REPEAT gate on real assets"
         run: python3 lanes/stoic-reference-pipeline/no_repeat_gate.py lanes/stoic-reference-pipeline/episodes/EP01-approval/manifest.json
@@ -51,8 +51,8 @@ jobs:
     steps:
       - name: "stoic-reference: render contract check"
         run: |
-          echo "Contract: VoiceForge only, -14 LUFS TP<=-1, no SFX between words, captions word-for-word never ahead, 4K, 3-judge full-watch >90 every part, private+12h."
-          echo "Blockers before render PASS: refs whole-watch 0/25, final AI oil-painting stills 0/84 (placeholders only)."
+          echo "Contract: VoiceForge only, -14 LUFS TP<=-1, no SFX between words, captions OWNER LAW 1-line bottom 60 word-for-word never ahead (lane phrase-chunk superseded), 4K, 3-judge full-watch >90 every part, private+12h."
+          echo "State: refs storyboard whole 25/25, transcript whole 20/25 (5 missing captions 429/sparse); stills own-tool painted 84/84+3 NO-REPEAT PASS, not AI, judge decides. Blocker: VoiceForge secret owner-only."
           if [ "${{ github.event.inputs.mode }}" != "full" ]; then echo "GATE MODE: render held, no fake PASS. SEND_BACK stands for publish."; exit 0; fi
           if [ -z "$VOICEFORGE_ENDPOINT" ]; then echo "SEND_BACK: VoiceForge endpoint/secret absent, no substitute TTS."; exit 2; fi
-          echo "SEND_BACK: VoiceForge present but refs/stills blockers above unresolved."; exit 2
+          echo "SEND_BACK: VoiceForge present but render/judge implementation not wired in this workflow; no fake PASS."; exit 2
