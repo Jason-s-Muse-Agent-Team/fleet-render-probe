@@ -28,6 +28,19 @@ PRESETS=[
  {"voice_id":"es-ES-AlvaroNeural","name":"Alvaro (ES male)","lang":"es-ES","clone":False},
  {"voice_id":"fr-FR-HenriNeural","name":"Henri (FR male)","lang":"fr-FR","clone":False},
  {"voice_id":"de-DE-ConradNeural","name":"Conrad (DE male)","lang":"de-DE","clone":False}]
+
+# PREVENTION GATE 2026-12-30 (Mitchell Hashimoto, ep08 voice cure2):
+# flite/offline fallback DISABLED fail-closed by default, cannot be enabled
+# by environment: any attempt raises SEND_BACK in synth(). A segment counts
+# only with engine voiceforge-gemini-3.8-inside + HTTP 200 recorded.
+VF_FLITE_FALLBACK_DISABLED = True
+VF_FAIL_CLOSED = os.environ.get('VF_FAIL_CLOSED', '1') != '0'
+def _assert_no_flite_fallback():
+    if os.environ.get('VF_FLITE_FALLBACK', 'disabled').lower() not in ('disabled','off','0','false'):
+        raise RuntimeError('SEND_BACK: flite/offline fallback banned, cannot be enabled (fail-closed default, 2026-12-30 prevention gate)')
+    if not VF_FAIL_CLOSED:
+        raise RuntimeError('SEND_BACK: VF_FAIL_CLOSED=0 rejected; VoiceForge pipeline voicing is fail-closed only')
+
 GEMINI_MODELS=["gemini-3.8-flash-tts","gemini-3.8-flash-lite-tts"]  # primary, then lite, INSIDE VoiceForge only
 GEMINI_VOICE={"en-US-EricNeural":"Algenib","en-US-AriaNeural":"Aoede",
  "en-US-GuyNeural":"Puck","en-GB-RyanNeural":"Iapetus","en-GB-SoniaNeural":"Autonoe",
@@ -201,7 +214,8 @@ def _normalize_apostrophes(text):
 # _flite_tts and edge_tts fallback deleted. No generic voices, no
 # flite/edge fallback ever; synth below is fail-closed.
 
-def synth(text,voice_id,stability=.5,similarity=.75,style=0.0,speaker_boost=True,fmt='mp3',engine='voiceforge',max_gemini_attempts=None):
+def synth(text,voice_id,stability=.5,similarity=.75,style=0.0,speaker_boost=True,fmt='mp3',engine='voiceforge',max_gemini_attempts=None,require_38_inside=False):
+    _assert_no_flite_fallback()
     """Ultimate tier: unlimited chars (chunked).
     engine='voiceforge' (default/only pipeline route) = Google TTS 3.8
     INSIDE VoiceForge, sole synth route. Voice order (owner 2026-12-27
