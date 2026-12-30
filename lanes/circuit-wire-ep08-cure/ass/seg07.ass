@@ -1,0 +1,20 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:06.04,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: MacRumors Dec 29
+Dialogue: 0,0:00:00.00,0:00:01.79,Cap,,0,0,0,,{\k32}Caller {\k23}two, {\k37}Marcus, {\k18}you {\k27}build {\k14}on {\k27}these
+Dialogue: 0,0:00:01.79,0:00:03.02,Cap,,0,0,0,,{\k32}models {\k18}and {\k23}hold {\k18}the {\k32}stock.
+Dialogue: 0,0:00:03.02,0:00:04.90,Cap,,0,0,0,,{\k27}Which {\k32}denial {\k37}matters {\k27}most, {\k18}and {\k27}which {\k18}gap
+Dialogue: 0,0:00:04.90,0:00:05.54,Cap,,0,0,0,,{\k27}keeps {\k18}you {\k18}up?
