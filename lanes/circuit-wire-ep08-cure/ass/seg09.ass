@@ -1,0 +1,37 @@
+[Script Info]
+Title: THE CIRCUIT WIRE ep08 cure
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,120,&H00FFFFFF,&HFF000000,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,0,2,240,240,180,1
+Style: Ticker,DejaVu Sans,64,&H0000E5FF,&H0000E5FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,7,0,0,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:36.21,Ticker,,0,0,0,,{\move(3840,84,-2600,84)}THE CIRCUIT WIRE  •  ep08  •  credit: MacRumors Dec 29
+Dialogue: 0,0:00:00.00,0:00:01.64,Cap,,0,0,0,,{\k30}Google {\k22}also {\k34}widened {\k17}the {\k26}lens: {\k34}broader
+Dialogue: 0,0:00:01.64,0:00:03.53,Cap,,0,0,0,,{\k39}attempts {\k13}to {\k34}access, {\k39}distill, {\k17}and {\k47}exfiltrate
+Dialogue: 0,0:00:03.53,0:00:05.29,Cap,,0,0,0,,{\k39}frontier {\k34}models, {\k17}its {\k30}Secure {\k13}AI {\k43}Framework
+Dialogue: 0,0:00:05.29,0:00:06.88,Cap,,0,0,0,,{\k73}countermeasures, {\k47}collective {\k39}defense.
+Dialogue: 0,0:00:06.88,0:00:08.52,Cap,,0,0,0,,{\k34}Tested, {\k22}that {\k34}framing {\k22}does {\k17}two {\k34}things.
+Dialogue: 0,0:00:08.52,0:00:10.37,Cap,,0,0,0,,{\k13}It {\k26}tells {\k17}the {\k26}truth {\k22}that {\k26}model {\k26}theft {\k13}is {\k17}now
+Dialogue: 0,0:00:10.37,0:00:11.49,Cap,,0,0,0,,{\k13}an {\k60}industry-wide {\k39}contest.
+Dialogue: 0,0:00:11.49,0:00:13.04,Cap,,0,0,0,,{\k17}And {\k13}it {\k26}moves {\k17}the {\k43}spotlight {\k22}from {\k17}one
+Dialogue: 0,0:00:13.04,0:00:14.80,Cap,,0,0,0,,{\k43}Christmas {\k47}intrusion, {\k22}with {\k17}one {\k47}credential
+Dialogue: 0,0:00:14.80,0:00:16.61,Cap,,0,0,0,,{\k26}flaw, {\k13}to {\k9}a {\k34}general {\k30}threat {\k39}everyone {\k30}faces.
+Dialogue: 0,0:00:16.61,0:00:18.54,Cap,,0,0,0,,{\k22}Both {\k17}can {\k13}be {\k26}true. {\k22}Hold {\k26}both, {\k34}without {\k34}letting
+Dialogue: 0,0:00:18.54,0:00:20.09,Cap,,0,0,0,,{\k17}the {\k34}general {\k26}frame {\k39}dissolve {\k39}specific
+Dialogue: 0,0:00:20.09,0:00:21.51,Cap,,0,0,0,,{\k69}accountability. {\k39}Somebody {\k22}used {\k13}an
+Dialogue: 0,0:00:21.51,0:00:23.23,Cap,,0,0,0,,{\k86}employee-credential {\k65}vulnerability, {\k13}in {\k9}a
+Dialogue: 0,0:00:23.23,0:00:25.00,Cap,,0,0,0,,{\k34}testing {\k56}environment, {\k22}over {\k9}a {\k39}holiday, {\k17}and
+Dialogue: 0,0:00:25.00,0:00:26.89,Cap,,0,0,0,,{\k30}copied {\k22}code {\k22}from {\k17}two {\k26}named {\k39}frontier {\k34}models.
+Dialogue: 0,0:00:26.89,0:00:28.66,Cap,,0,0,0,,{\k17}One {\k22}more {\k43}boundary: {\k26}Apple {\k22}says {\k22}Siri {\k13}AI {\k13}is
+Dialogue: 0,0:00:28.66,0:00:30.59,Cap,,0,0,0,,{\k39}unlikely {\k13}to {\k13}be {\k43}affected, {\k34}because {\k13}it {\k22}does {\k17}not
+Dialogue: 0,0:00:30.59,0:00:32.14,Cap,,0,0,0,,{\k17}use {\k17}the {\k30}Gemini {\k30}models {\k30}Google {\k30}offers
+Dialogue: 0,0:00:32.14,0:00:33.99,Cap,,0,0,0,,{\k47}customers. {\k22}That {\k13}is {\k34}Apple's {\k30}claim, {\k39}reported
+Dialogue: 0,0:00:33.99,0:00:35.71,Cap,,0,0,0,,{\k13}by {\k47}MacRumors, {\k17}and {\k13}we {\k26}label {\k13}it {\k22}that {\k22}way.
