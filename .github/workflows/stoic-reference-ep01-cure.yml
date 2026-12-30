@@ -42,17 +42,49 @@ jobs:
             lanes/stoic-reference-pipeline/episodes/EP01-approval/manifest.json
             lanes/stoic-reference-pipeline/episodes/EP01-approval/stills/
           retention-days: 14
-  ep01-render-hold:
-    name: "stoic-reference: ep01 VoiceForge render (fail-closed hold)"
+  ep01-render:
+    name: "stoic-reference: ep01 VoiceForge full render (fail-closed)"
     needs: ep01-stills
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     env:
-      VOICEFORGE_ENDPOINT: ${{ secrets.VOICEFORGE_ENDPOINT }}
+      GEMINI_KEY_1: ${{ secrets.GEMINI_KEY_1 }}
+      GEMINI_KEY_2: ${{ secrets.GEMINI_KEY_2 }}
+      GEMINI_KEY_3: ${{ secrets.GEMINI_KEY_3 }}
+      GEMINI_KEY_4: ${{ secrets.GEMINI_KEY_4 }}
+      GEMINI_KEY_5: ${{ secrets.GEMINI_KEY_5 }}
+      GEMINI_KEY_6: ${{ secrets.GEMINI_KEY_6 }}
+      GEMINI_KEY_7: ${{ secrets.GEMINI_KEY_7 }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
     steps:
-      - name: "stoic-reference: render contract check"
+      - uses: actions/checkout@v4
+      - name: "stoic-reference: gate mode holds render, no fake PASS"
+        if: github.event.inputs.mode != 'full'
+        run: echo "GATE MODE: render held. SEND_BACK stands for publish until mode=full renders."
+      - uses: actions/setup-python@v5
+        if: github.event.inputs.mode == 'full'
+        with: { python-version: "3.12" }
+      - name: "stoic-reference: install ffmpeg + fonts + pillow"
+        if: github.event.inputs.mode == 'full'
         run: |
-          echo "Contract: VoiceForge only, -14 LUFS TP<=-1, no SFX between words, captions OWNER LAW 1-line bottom 60 word-for-word never ahead (lane phrase-chunk superseded), 4K, 3-judge full-watch >90 every part, private+12h."
-          echo "State: refs storyboard whole 25/25, transcript whole 20/25 (5 missing captions 429/sparse); stills own-tool painted 84/84+3 NO-REPEAT PASS, not AI, judge decides. Blocker: VoiceForge secret owner-only."
-          if [ "${{ github.event.inputs.mode }}" != "full" ]; then echo "GATE MODE: render held, no fake PASS. SEND_BACK stands for publish."; exit 0; fi
-          if [ -z "$VOICEFORGE_ENDPOINT" ]; then echo "SEND_BACK: VoiceForge endpoint/secret absent, no substitute TTS."; exit 2; fi
-          echo "SEND_BACK: VoiceForge present but render/judge implementation not wired in this workflow; no fake PASS."; exit 2
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --quiet pillow
+      - name: "stoic-reference: build 84+3 stills + no-repeat gate"
+        if: github.event.inputs.mode == 'full'
+        run: |
+          python3 lanes/stoic-reference-pipeline/episodes/EP01-approval/make_stills.py
+          python3 lanes/stoic-reference-pipeline/no_repeat_gate.py lanes/stoic-reference-pipeline/episodes/EP01-approval/manifest.json
+      - name: "stoic-reference: EP01 full render VoiceForge only (in-job 127.0.0.1:8765)"
+        if: github.event.inputs.mode == 'full'
+        run: python3 lanes/stoic-reference-pipeline/episodes/EP01-approval/render_ep01.py
+      - uses: actions/upload-artifact@v4
+        if: github.event.inputs.mode == 'full'
+        with:
+          name: stoic-reference-ep01-render
+          path: lanes/stoic-reference-pipeline/episodes/EP01-approval/render-out/
+          retention-days: 14
+          if-no-files-found: error
